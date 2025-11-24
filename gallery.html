@@ -1,0 +1,579 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+
+<!-- Mirrored from themewagon.github.io/fitnessclub/gallery.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 23 Nov 2025 15:36:21 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> Ubaald Gym</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.html">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo3.png">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        /* ===============================
+   GLOBAL HEADER STYLE
+================================*/
+        .header-area {
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Main Header */
+        .main-header {
+            padding: 18px 0;
+            transition: 0.3s ease;
+        }
+
+        /* Sticky Shrink Effect */
+        .header-sticky.sticky-bar {
+            padding: 10px 0;
+            background: #000;
+        }
+
+        /* LOGO */
+        .logo img {
+            max-width: 80px;
+            transition: 0.3s ease;
+        }
+
+        .header-sticky.sticky-bar .logo img {
+            max-width: 130px;
+        }
+
+        /* ===============================
+   DESKTOP MENU
+================================*/
+        .main-menu nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .main-menu nav ul li {
+            position: relative;
+        }
+
+        .main-menu nav ul li a {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 500;
+            text-transform: uppercase;
+            padding: 8px 5px;
+            transition: 0.3s;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        /* --- Modern Underline Hover Effect --- */
+        .main-menu nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0%;
+            height: 3px;
+            background: #ff2e63;
+            transition: 0.3s ease;
+            border-radius: 10px;
+        }
+
+        .main-menu nav ul li a:hover::after,
+        .main-menu nav ul li:hover>a::after,
+        .main-menu nav ul li.active>a::after {
+            width: 100%;
+        }
+
+        .main-menu nav ul li a:hover,
+        .main-menu nav ul li.active a {
+            color: #ff2e63;
+        }
+
+        /* ===============================
+   DROPDOWN STYLE (Optional)
+================================*/
+        .main-menu nav ul li ul.dropdown {
+            position: absolute;
+            top: 120%;
+            left: 0;
+            min-width: 180px;
+            background: #000;
+            border: 1px solid #222;
+            padding: 12px 0;
+            border-radius: 6px;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.3s ease;
+        }
+
+        .main-menu nav ul li:hover ul.dropdown {
+            opacity: 1;
+            visibility: visible;
+            top: 100%;
+        }
+
+        .dropdown li {
+            padding: 8px 20px;
+        }
+
+        .dropdown li a {
+            font-size: 14px;
+            text-transform: capitalize;
+            letter-spacing: 0.5px;
+        }
+
+        /* ===============================
+   MOBILE MENU
+================================*/
+        .mobile_menu {
+            display: none;
+        }
+
+        @media (max-width: 991px) {
+            .main-menu {
+                display: none !important;
+            }
+
+            .mobile_menu {
+                display: block;
+            }
+        }
+
+        /* ===============================
+   MOBILE MENU (Custom Look)
+================================*/
+        .mobile_menu ul {
+            list-style: none;
+            background: #000;
+            padding: 20px;
+            border-top: 1px solid #222;
+        }
+
+        .mobile_menu ul li {
+            padding: 12px 0;
+        }
+
+        .mobile_menu ul li a {
+            color: #fff;
+            font-size: 18px;
+            text-transform: uppercase;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .mobile_menu ul li a:hover {
+            color: #ff2e63;
+        }
+
+        /* Hamburger Icon */
+        .meanmenu-reveal {
+            color: #fff !important;
+            font-size: 36px !important;
+        }
+
+
+
+        /* Hero Background */
+        .hero-bg {
+            background: url("assets/img/bb1.jpg") no-repeat center center/cover;
+            background-attachment: fixed;
+            /* <-- FIXED BACKGROUND */
+            position: relative;
+            width: 100%;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Dark Overlay */
+        .hero-bg::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        /* Text Container */
+        .hero-cap2 {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        /* Hero Title */
+        .hero-cap2 h2 {
+            font-size: 55px;
+            font-weight: 800;
+            color: #fff;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        /* Home Button */
+        .hero-home-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 30px;
+            background: #fbb03b;
+            color: #000;
+            font-weight: 700;
+            border-radius: 30px;
+            text-transform: uppercase;
+            transition: 0.3s ease;
+        }
+
+        .hero-home-btn:hover {
+            background: #ffffff;
+            color: #000;
+        }
+
+        /* -----------------------
+   Responsive Design
+-------------------------*/
+
+        @media(max-width: 992px) {
+            .hero-cap2 h2 {
+                font-size: 42px;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .hero-bg {
+                height: 45vh;
+                background-attachment: scroll;
+                /* better for mobile performance */
+            }
+
+            .hero-cap2 h2 {
+                font-size: 32px;
+            }
+
+            .hero-home-btn {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+        }
+        
+    </style>
+</head>
+
+<body>
+    <!-- ? Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo3.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader Start -->
+    <header>
+        <!--? Header Start -->
+        <div class="header-area header-transparent">
+            <div class="main-header header-sticky">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <!-- Logo -->
+                        <div class="col-xl-2 col-lg-2 col-md-1">
+                            <div class="logo">
+                                <a href="index.html"><img src="assets/img/logo3.png" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-xl-10 col-lg-10 col-md-10">
+                            <div class="menu-main d-flex align-items-center justify-content-end">
+                                <!-- Main-menu -->
+                                <div class="main-menu f-right d-none d-lg-block">
+                                    <nav>
+                                        <ul id="navigation">
+                                            <li><a href="index.html">Home</a></li>
+                                            <li><a href="about.html">About</a></li>
+                                            <li><a href="schedule.html">Classes</a></li>
+                                            <li><a href="services.html">Services</a></li>
+                                            <li><a href="gallery.html">gallery</a></li>
+                                            <li><a href="contact.html">Contact</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- Mobile Menu -->
+                        <div class="col-12">
+                            <div class="mobile_menu d-block d-lg-none"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Header End -->
+    </header>
+    <main>
+        <!-- Hero Start -->
+        <div class="slider-area2 hero-bg">
+            <div class="slider-height2 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12 text-center">
+                            <div class="hero-cap hero-cap2 pt-70">
+                                <h2>Our Gallery</h2>
+
+                                <!-- Home Button -->
+                                <a href="index.html" class="hero-home-btn">
+                                    <i class="fa fa-home"></i> Home
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Hero End -->
+
+        <!--? Gallery Area Start -->
+        <div class="gallery-area section-padding30">
+            <div class="container-fluid p-0 fix">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="box snake mb-30">
+                            <div class="gallery-img big-img"
+                                style="background-image: url(assets/img/gallery/gallery1.png);"></div>
+                            <div class="overlay">
+                                <div class="overlay-content">
+                                    <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
+                                    <h3>Best fitness gallery</h3>
+                                    <p>Fitness, Body</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6 col-sm-6">
+                                <div class="box snake mb-30">
+                                    <div class="gallery-img small-img"
+                                        style="background-image: url(assets/img/gallery/gallery2.png);"></div>
+                                    <div class="overlay">
+                                        <div class="overlay-content">
+                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
+                                            <h3>Best fitness gallery</h3>
+                                            <p>Fitness, Body</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6 col-sm-6">
+                                <div class="box snake mb-30">
+                                    <div class="gallery-img small-img"
+                                        style="background-image: url(assets/img/gallery/gallery3.png);"></div>
+                                    <div class="overlay">
+                                        <div class="overlay-content">
+                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
+                                            <h3>Best fitness gallery</h3>
+                                            <p>Fitness, Body</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6 col-sm-6">
+                                <div class="box snake mb-30">
+                                    <div class="gallery-img small-img"
+                                        style="background-image: url(assets/img/gallery/gallery4.png);"></div>
+                                    <div class="overlay">
+                                        <div class="overlay-content">
+                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
+                                            <h3>Best fitness gallery</h3>
+                                            <p>Fitness, Body</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6 col-sm-6">
+                                <div class="box snake mb-30">
+                                    <div class="gallery-img small-img"
+                                        style="background-image: url(assets/img/gallery/gallery5.png);"></div>
+                                    <div class="overlay">
+                                        <div class="overlay-content">
+                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
+                                            <h3>Best fitness gallery</h3>
+                                            <p>Fitness, Body</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Gallery Area End -->
+    </main>
+
+    <footer>
+        <!--? Footer Start-->
+        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+            <div class="container">
+                <div class="footer-top footer-padding">
+                    <!-- Footer Menu -->
+                    <div class="row d-flex justify-content-between">
+                        <div class="col-xl-2 col-lg-2 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Useful links</h4>
+                                    <ul>
+                                        <li><a href="about.html">About</a></li>
+                                        <li><a href="gallery.html">Gallery</a></li>
+                                        <li><a href="services.html">Services</a></li>
+                                        <li><a href="schedule.html">Classes</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Open hour</h4>
+                                    <ul>
+                                        <li><a href="#">Weekdays (Mon–Fri): 5 AM – 9 AM</a></li>
+                                        <li><a href="#">Weekdays (Mon–Fri): 4 PM – 9 PM</a></li>
+                                        <li><a href="#">Saturday: 5 AM – 9 AM & 4 PM – 9 PM</a></li>
+                                        <li><a href="#">Sunday: Holiday</a></li>
+                                    </ul>
+
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Support</h4>
+                                    <ul>
+                                        <li><a href="#">Login</a></li>
+                                        <li><a href="#">My account</a></li>
+                                        <li><a href="#">Subscribe</a></li>
+                                        <li><a href="#">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-md-5 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <!-- logo -->
+                                <div class="footer-logo">
+                                    <a href="index.html"><img src="assets/img/logo3.png" alt=""
+                                            style="width: 200px;"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <div class="row d-flex align-items-center">
+                        <div class="col-lg-12">
+                            <div class="footer-copy-right text-center">
+                                <p class="footer-text">
+
+                                    Copyright © 2025 Ubaald Gym. All Rights Reserved.
+                                    <br>
+                                    Designed & Developed by <span class="dev-name"><a
+                                            href="https://jebindevp.github.io/My-Protifolio/">Jebin Devp</a></span>.
+                                </p>
+
+                                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End-->
+    </footer>
+    <!-- Scroll Up -->
+    <div id="back-top">
+        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
+    </div>
+
+    <!-- JS here -->
+
+    <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <!-- Jquery, Popper, Bootstrap -->
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Jquery Mobile Menu -->
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+
+    <!-- Jquery Slick , Owl-Carousel Plugins -->
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <!-- One Page, Animated-HeadLin -->
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/animated.headline.js"></script>
+    <script src="assets/js/jquery.magnific-popup.js"></script>
+
+    <!-- Date Picker -->
+    <script src="assets/js/gijgo.min.js"></script>
+    <!-- Nice-select, sticky -->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+
+    <!-- counter , waypoint -->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.countdown.min.js"></script>
+
+
+    <script src="assets/js/hover-direction-snake.min.js"></script>
+
+    <!-- contact js -->
+    <script src="assets/js/contact.js"></script>
+    <script src="assets/js/jquery.form.js"></script>
+    <script src="assets/js/jquery.validate.min.js"></script>
+    <script src="assets/js/mail-script.js"></script>
+    <script src="assets/js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Jquery Plugins, main Jquery -->
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+<!-- Mirrored from themewagon.github.io/fitnessclub/gallery.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 23 Nov 2025 15:36:21 GMT -->
+
+</html>

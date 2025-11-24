@@ -1,0 +1,793 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+
+<!-- Mirrored from themewagon.github.io/fitnessclub/from.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 23 Nov 2025 15:36:44 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> Health & Fitness | Template </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.html">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+    <style>
+        /* ===============================
+   GLOBAL HEADER STYLE
+================================*/
+        .header-area {
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Main Header */
+        .main-header {
+            padding: 18px 0;
+            transition: 0.3s ease;
+        }
+
+        /* Sticky Shrink Effect */
+        .header-sticky.sticky-bar {
+            padding: 10px 0;
+            background: #000;
+        }
+
+        /* LOGO */
+        .logo img {
+            max-width: 80px;
+            transition: 0.3s ease;
+        }
+
+        .header-sticky.sticky-bar .logo img {
+            max-width: 130px;
+        }
+
+        /* ===============================
+   DESKTOP MENU
+================================*/
+        .main-menu nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .main-menu nav ul li {
+            position: relative;
+        }
+
+        .main-menu nav ul li a {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 500;
+            text-transform: uppercase;
+            padding: 8px 5px;
+            transition: 0.3s;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        /* --- Modern Underline Hover Effect --- */
+        .main-menu nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0%;
+            height: 3px;
+            background: #ff2e63;
+            transition: 0.3s ease;
+            border-radius: 10px;
+        }
+
+        .main-menu nav ul li a:hover::after,
+        .main-menu nav ul li:hover>a::after,
+        .main-menu nav ul li.active>a::after {
+            width: 100%;
+        }
+
+        .main-menu nav ul li a:hover,
+        .main-menu nav ul li.active a {
+            color: #ff2e63;
+        }
+
+        /* ===============================
+   DROPDOWN STYLE (Optional)
+================================*/
+        .main-menu nav ul li ul.dropdown {
+            position: absolute;
+            top: 120%;
+            left: 0;
+            min-width: 180px;
+            background: #000;
+            border: 1px solid #222;
+            padding: 12px 0;
+            border-radius: 6px;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.3s ease;
+        }
+
+        .main-menu nav ul li:hover ul.dropdown {
+            opacity: 1;
+            visibility: visible;
+            top: 100%;
+        }
+
+        .dropdown li {
+            padding: 8px 20px;
+        }
+
+        .dropdown li a {
+            font-size: 14px;
+            text-transform: capitalize;
+            letter-spacing: 0.5px;
+        }
+
+        /* ===============================
+   MOBILE MENU
+================================*/
+        .mobile_menu {
+            display: none;
+        }
+
+        @media (max-width: 991px) {
+            .main-menu {
+                display: none !important;
+            }
+
+            .mobile_menu {
+                display: block;
+            }
+        }
+
+        /* ===============================
+   MOBILE MENU (Custom Look)
+================================*/
+        .mobile_menu ul {
+            list-style: none;
+            background: #000;
+            padding: 20px;
+            border-top: 1px solid #222;
+        }
+
+        .mobile_menu ul li {
+            padding: 12px 0;
+        }
+
+        .mobile_menu ul li a {
+            color: #fff;
+            font-size: 18px;
+            text-transform: uppercase;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .mobile_menu ul li a:hover {
+            color: #ff2e63;
+        }
+
+        /* Hamburger Icon */
+        .meanmenu-reveal {
+            color: #fff !important;
+            font-size: 36px !important;
+        }
+
+
+        /* Slider area background */
+        .slider-area2 {
+            width: 100%;
+            position: relative;
+        }
+
+        .slider-height2 {
+            background-image: url("assets/img/bb1.jpg");
+            /* 🔹 change your bg image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 350px;
+            position: relative;
+        }
+
+        .hero-cap2 h2 {
+            color: #fff;
+            font-size: 55px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        /* Home Button Style */
+        .home-btn {
+            display: inline-block;
+            padding: 10px 25px;
+            color: #fff;
+            background: #e91e63;
+            font-size: 16px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .home-btn:hover {
+            background: #ff3f7f;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .slider-height2 {
+                height: 250px;
+            }
+
+            .hero-cap2 h2 {
+                font-size: 35px;
+            }
+
+            .home-btn {
+                font-size: 14px;
+                padding: 8px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .slider-height2 {
+                height: 200px;
+            }
+
+            .hero-cap2 h2 {
+                font-size: 28px;
+            }
+        }
+
+
+
+        /* =========================
+   CONTACT SECTION
+========================== */
+        .contact-section {
+            padding: 80px 0;
+            background: #fbf9f9;
+            color: #fdf8f8;
+        }
+
+        /* Google Map */
+        .map-wrapper iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(255, 187, 0, 0.2);
+        }
+
+        /* Right Form Box */
+        .contact-box {
+            background: #1a1a1a;
+            padding: 40px 35px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255, 187, 0, 0.1);
+        }
+
+        /* Title */
+        .section-title span {
+            color: #fbb03b;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-top: 10px;
+        }
+
+        /* Inputs */
+        .contact-box input,
+        .contact-box select,
+        .contact-box textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 18px;
+            background: #121212;
+            border: 1px solid #333;
+            border-radius: 8px;
+            color: #fff;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .contact-box input:focus,
+        .contact-box textarea:focus,
+        .contact-box select:focus {
+            border-color: #fbb03b;
+            box-shadow: 0 0 10px rgba(255, 187, 0, 0.3);
+        }
+
+        /* Button */
+        .btn-submit {
+            width: 100%;
+            padding: 15px;
+            background: #fbb03b;
+            color: #000;
+            font-size: 18px;
+            font-weight: 700;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .map-wrapper iframe {
+                height: 300px;
+            }
+
+            .contact-box {
+                padding: 30px 20px;
+            }
+
+            .section-title h2 {
+                font-size: 26px;
+            }
+        }
+
+
+        /* ===========================
+   GET IN TOUCH SECTION STYLE
+=========================== */
+        .gettouch-section {
+            background: #fff;
+            padding: 60px 0;
+            color: #fff;
+        }
+
+        .gettouch-section .gt-text {
+            background: #1a1a1a;
+            padding: 30px 25px;
+            text-align: center;
+            border-radius: 12px;
+            transition: 0.4s ease;
+            border: 1px solid #222;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .gettouch-section .gt-text:hover {
+            transform: translateY(-10px);
+            background: #fbb03b;
+            color: #000;
+            border-color: #fbb03b;
+            box-shadow: 0 10px 30px rgba(251, 176, 59, 0.3);
+        }
+
+        /* Icon Style */
+        .gettouch-section .gt-text i {
+            font-size: 50px;
+            color: red;
+            margin-bottom: 15px;
+            display: inline-block;
+            transition: 0.4s ease;
+        }
+
+        .gettouch-section .gt-text:hover i {
+            color: #000;
+            transform: scale(1.2);
+        }
+
+        /* Text */
+        .gettouch-section .gt-text p,
+        .gettouch-section .gt-text ul li {
+            font-size: 16px;
+            margin: 5px 0;
+            color: #ccc;
+            transition: 0.4s ease;
+        }
+
+        .gettouch-section .gt-text:hover p,
+        .gettouch-section .gt-text:hover ul li {
+            color: #000;
+        }
+
+        /* Phone Numbers List */
+        .gettouch-section .gt-text ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        /* ===========================
+       RESPONSIVE DESIGN
+============================== */
+
+        /* Tablets */
+        @media (max-width: 992px) {
+            .gettouch-section .gt-text {
+                margin-bottom: 20px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .gettouch-section {
+                padding: 40px 0;
+            }
+
+            .gettouch-section .gt-text {
+                padding: 25px 20px;
+            }
+        }
+
+        /* Small Mobile */
+        @media (max-width: 480px) {
+            .gettouch-section .gt-text i {
+                font-size: 28px;
+            }
+
+            .gettouch-section .gt-text p,
+            .gettouch-section .gt-text ul li {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ? Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo3.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader Start -->
+    <header>
+        <!--? Header Start -->
+        <div class="header-area header-transparent">
+            <div class="main-header header-sticky">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <!-- Logo -->
+                        <div class="col-xl-2 col-lg-2 col-md-1">
+                            <div class="logo">
+                                <a href="index.html"><img src="assets/img/logo3.png" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-xl-10 col-lg-10 col-md-10">
+                            <div class="menu-main d-flex align-items-center justify-content-end">
+                                <!-- Main-menu -->
+                                <div class="main-menu f-right d-none d-lg-block">
+                                    <nav>
+                                        <ul id="navigation">
+                                            <li><a href="index.html">Home</a></li>
+                                            <li><a href="about.html">About</a></li>
+                                            <li><a href="schedule.html">Classes</a></li>
+                                            <li><a href="services.html">Services</a></li>
+                                            <li><a href="gallery.html">gallery</a></li>
+                                            <li><a href="contact.html">Contact</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- Mobile Menu -->
+                        <div class="col-12">
+                            <div class="mobile_menu d-block d-lg-none"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Header End -->
+    </header>
+    <main>
+
+        <!-- Slider Area Start -->
+        <div class="slider-area2">
+            <div class="slider-height2 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12">
+                            <div class="hero-cap hero-cap2 text-center pt-70">
+                                <h2>New Members</h2>
+                                <a href="index.html" class="home-btn">Home</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Slider Area End -->
+
+        <!--? Contact form Start -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="row">
+
+                    <!-- LEFT : GOOGLE MAP -->
+                    <div class="col-lg-6 col-md-12">
+                        <div class="map-wrapper">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.482175602238!2d77.5946!3d11.0587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDAzJzMxLjMiTiA3N8KwMzUnNDQuNiJF!5e0!3m2!1sen!2sin!4v1700000000000"
+                                allowfullscreen="" loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT : CONTACT FORM -->
+                    <div class="col-lg-6 col-md-12">
+                        <div class="contact-box">
+                            <div class="section-title">
+                                <span>Contact Form</span>
+                                <h2>Feel Free to Contact Us!</h2>
+                            </div>
+
+                            <form id="waForm">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <input type="text" id="name" placeholder="Your Name" required>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <input type="text" id="phone" placeholder="Phone Number" required>
+                                    </div>
+
+                                    <div class="col-md-6" style="color: black;">
+                                        <select id="service">
+                                            <option value="Boxing Training">Boxing Training</option>
+                                            <option value="Fitness Coaching">Fitness Coaching</option>
+                                            <option value="Personal Training">Personal Training</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <input type="email" id="email" placeholder="Email Address">
+                                    </div>
+
+                                    <div class="col-md-12">
+                                        <textarea id="message" placeholder="Your Message"></textarea>
+                                    </div>
+
+                                    <div class="col-md-12">
+                                        <button type="submit" class="btn-submit">Send Message on WhatsApp</button>
+                                    </div>
+                                </div>
+                            </form>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Contact form End -->
+
+        <!-- Get In Touch Section Begin -->
+        <div class="gettouch-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="gt-text">
+                            <i class="fa fa-map-marker"></i>
+                            <p>333 Middle Winchendon Rd, Rindge,<br /> NH 03461</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="gt-text">
+                            <i class="fa fa-mobile"></i>
+                            <ul>
+                                <li>125-711-811</li>
+                                <li>125-668-886</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="gt-text email">
+                            <i class="fa fa-envelope"></i>
+                            <p>Support.gymcenter@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Get In Touch Section End -->
+
+    </main>
+
+    <footer>
+        <!--? Footer Start-->
+        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+            <div class="container">
+                <div class="footer-top footer-padding">
+                    <!-- Footer Menu -->
+                    <div class="row d-flex justify-content-between">
+                        <div class="col-xl-2 col-lg-2 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Useful links</h4>
+                                    <ul>
+                                        <li><a href="about.html">About</a></li>
+                                        <li><a href="gallery.html">Gallery</a></li>
+                                        <li><a href="services.html">Services</a></li>
+                                        <li><a href="schedule.html">Classes</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Open hour</h4>
+                                    <ul>
+                                        <li><a href="#">Weekdays (Mon–Fri): 5 AM – 9 AM</a></li>
+                                        <li><a href="#">Weekdays (Mon–Fri): 4 PM – 9 PM</a></li>
+                                        <li><a href="#">Saturday: 5 AM – 9 AM & 4 PM – 9 PM</a></li>
+                                        <li><a href="#">Sunday: Holiday</a></li>
+                                    </ul>
+
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Support</h4>
+                                    <ul>
+                                        <li><a href="#">Login</a></li>
+                                        <li><a href="#">My account</a></li>
+                                        <li><a href="#">Subscribe</a></li>
+                                        <li><a href="#">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-md-5 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <!-- logo -->
+                                <div class="footer-logo">
+                                    <a href="index.html"><img src="assets/img/logo3.png" alt=""
+                                            style="width: 200px;"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <div class="row d-flex align-items-center">
+                        <div class="col-lg-12">
+                            <div class="footer-copy-right text-center">
+                                <p class="footer-text">
+
+                                    Copyright © 2025 Ubaald Gym. All Rights Reserved.
+                                    <br>
+                                    Designed & Developed by <span class="dev-name"><a
+                                            href="https://jebindevp.github.io/My-Protifolio/">Jebin Devp</a></span>.
+                                </p>
+
+                                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End-->
+    </footer>
+    <!-- Scroll Up -->
+    <div id="back-top">
+        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
+    </div>
+
+    <!-- JS here -->
+
+    <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <!-- Jquery, Popper, Bootstrap -->
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Jquery Mobile Menu -->
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+
+    <!-- Jquery Slick , Owl-Carousel Plugins -->
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <!-- One Page, Animated-HeadLin -->
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/animated.headline.js"></script>
+    <script src="assets/js/jquery.magnific-popup.js"></script>
+
+    <!-- Date Picker -->
+    <script src="assets/js/gijgo.min.js"></script>
+    <!-- Nice-select, sticky -->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+
+    <!-- counter , waypoint -->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.countdown.min.js"></script>
+    <script src="assets/js/hover-direction-snake.min.js"></script>
+
+    <!-- contact js -->
+    <script src="assets/js/contact.js"></script>
+    <script src="assets/js/jquery.form.js"></script>
+    <script src="assets/js/jquery.validate.min.js"></script>
+    <script src="assets/js/mail-script.js"></script>
+    <script src="assets/js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Jquery Plugins, main Jquery -->
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        document.getElementById("waForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let phone = document.getElementById("phone").value;
+            let email = document.getElementById("email").value;
+            let service = document.getElementById("service").value;
+            let message = document.getElementById("message").value;
+
+            // 👉 Your WhatsApp Number
+            let whatsappNumber = "919487851243";
+
+            let finalMessage =
+                `*📩 New Contact Form Message*%0A%0A` +
+                `*👤 Name:* ${name}%0A` +
+                `*📞 Phone:* ${phone}%0A` +
+                `*📧 Email:* ${email}%0A` +
+                `*🛠 Service:* ${service}%0A` +
+                `*💬 Message:* ${message}`;
+
+            let url = `https://wa.me/${whatsappNumber}?text=${finalMessage}`;
+
+            window.open(url, '_blank');
+        });
+    </script>
+
+</body>
+
+<!-- Mirrored from themewagon.github.io/fitnessclub/from.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 23 Nov 2025 15:36:44 GMT -->
+
+</html>

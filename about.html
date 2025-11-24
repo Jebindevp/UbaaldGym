@@ -1,0 +1,1409 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+
+<!-- Mirrored from themewagon.github.io/fitnessclub/about.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 23 Nov 2025 15:36:20 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> Health & Fitness | Template </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.html">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo3.png">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+    <style>
+        /* ===============================
+   GLOBAL HEADER STYLE
+================================*/
+        .header-area {
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Main Header */
+        .main-header {
+            padding: 18px 0;
+            transition: 0.3s ease;
+        }
+
+        /* Sticky Shrink Effect */
+        .header-sticky.sticky-bar {
+            padding: 10px 0;
+            background: #000;
+        }
+
+        /* LOGO */
+        .logo img {
+            max-width: 80px;
+            transition: 0.3s ease;
+        }
+
+        .header-sticky.sticky-bar .logo img {
+            max-width: 130px;
+        }
+
+        /* ===============================
+   DESKTOP MENU
+================================*/
+        .main-menu nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .main-menu nav ul li {
+            position: relative;
+        }
+
+        .main-menu nav ul li a {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 500;
+            text-transform: uppercase;
+            padding: 8px 5px;
+            transition: 0.3s;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        /* --- Modern Underline Hover Effect --- */
+        .main-menu nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0%;
+            height: 3px;
+            background: #ff2e63;
+            transition: 0.3s ease;
+            border-radius: 10px;
+        }
+
+        .main-menu nav ul li a:hover::after,
+        .main-menu nav ul li:hover>a::after,
+        .main-menu nav ul li.active>a::after {
+            width: 100%;
+        }
+
+        .main-menu nav ul li a:hover,
+        .main-menu nav ul li.active a {
+            color: #ff2e63;
+        }
+
+        /* ===============================
+   DROPDOWN STYLE (Optional)
+================================*/
+        .main-menu nav ul li ul.dropdown {
+            position: absolute;
+            top: 120%;
+            left: 0;
+            min-width: 180px;
+            background: #000;
+            border: 1px solid #222;
+            padding: 12px 0;
+            border-radius: 6px;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.3s ease;
+        }
+
+        .main-menu nav ul li:hover ul.dropdown {
+            opacity: 1;
+            visibility: visible;
+            top: 100%;
+        }
+
+        .dropdown li {
+            padding: 8px 20px;
+        }
+
+        .dropdown li a {
+            font-size: 14px;
+            text-transform: capitalize;
+            letter-spacing: 0.5px;
+        }
+
+        /* ===============================
+   MOBILE MENU
+================================*/
+        .mobile_menu {
+            display: none;
+        }
+
+        @media (max-width: 991px) {
+            .main-menu {
+                display: none !important;
+            }
+
+            .mobile_menu {
+                display: block;
+            }
+        }
+
+        /* ===============================
+   MOBILE MENU (Custom Look)
+================================*/
+        .mobile_menu ul {
+            list-style: none;
+            background: #000;
+            padding: 20px;
+            border-top: 1px solid #222;
+        }
+
+        .mobile_menu ul li {
+            padding: 12px 0;
+        }
+
+        .mobile_menu ul li a {
+            color: #fff;
+            font-size: 18px;
+            text-transform: uppercase;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .mobile_menu ul li a:hover {
+            color: #ff2e63;
+        }
+
+        /* Hamburger Icon */
+        .meanmenu-reveal {
+            color: #fff !important;
+            font-size: 36px !important;
+        }
+
+
+
+        /* About Banner Wrapper */
+        .slider-area2 {
+            width: 100%;
+        }
+
+        /* Background Image with Fixed Parallax Effect */
+        .slider-height2 {
+            height: 300px;
+            background: url("assets/img/bb2.jpg") center center/cover no-repeat;
+            background-attachment: fixed;
+            /* ★ FIXED BACKGROUND */
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Dark Overlay */
+        .slider-height2::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+
+        /* Heading */
+        .hero-cap2 {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-cap2 h2 {
+            font-size: 52px;
+            color: #fff;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            animation: fadeInDown 0.8s ease-in-out;
+        }
+
+        /* Home Button */
+        .home-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 35px;
+            background: #ff4500;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .home-btn:hover {
+            background: #fff;
+            color: #ff4500;
+            transform: translateY(-4px);
+        }
+
+        /* Fade Animation */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .slider-height2 {
+                height: 220px;
+                background-attachment: scroll;
+                /* Mobile fix */
+            }
+
+            .hero-cap2 h2 {
+                font-size: 34px;
+            }
+
+            .home-btn {
+                padding: 9px 22px;
+                font-size: 13px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .slider-height2 {
+                height: 180px;
+            }
+
+            .hero-cap2 h2 {
+                font-size: 28px;
+            }
+        }
+
+
+
+
+
+        /* ABOUT SECTION */
+        .about-area {
+            padding: 80px 0;
+        }
+
+        .about-img {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .about-img img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.5s ease;
+        }
+
+        /* Hover Zoom */
+        .about-img:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Overlay */
+        .about-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            opacity: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: 0.5s ease;
+            border-radius: 10px;
+        }
+
+        .about-img:hover .about-overlay {
+            opacity: 1;
+        }
+
+        /* Name Text */
+        .trainer-name {
+            color: #fff;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: 0.5s ease;
+        }
+
+        .about-img:hover .trainer-name {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: 0.5s ease;
+        }
+
+        .about-img:hover .social-icons {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .social-icons a {
+            width: 45px;
+            height: 45px;
+            background: #fbb03b;
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: #fff;
+        }
+
+        /* About Text */
+        .about-caption h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .about-caption p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .about-caption .btn {
+            background: #fbb03b;
+            color: #000;
+            font-weight: 700;
+            padding: 12px 30px;
+            border-radius: 5px;
+            transition: 0.3s;
+            height: 50px;
+
+        }
+
+        .about-caption .btn:hover {
+            background: #000;
+            color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-caption h2 {
+                font-size: 28px;
+            }
+
+            .trainer-name {
+                font-size: 22px;
+            }
+
+            .social-icons a {
+                width: 38px;
+                height: 38px;
+                font-size: 18px;
+            }
+
+            .about-area {
+                padding: 50px 0;
+            }
+        }
+
+        .aboutus-section {
+            background: #0d0d0d;
+            color: #fff;
+            padding: 80px 0;
+        }
+
+        /* Left Side Video / Image */
+        .about-video {
+            position: relative;
+            height: 100%;
+            min-height: 450px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .about-video::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.45);
+            top: 0;
+            left: 0;
+        }
+
+        /* Play Button */
+        .about-video .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #fbb03b;
+            color: #000;
+            font-size: 28px;
+            padding: 20px 28px;
+            border-radius: 50%;
+            transition: 0.3s ease;
+        }
+
+        .about-video .play-btn:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        /* Right Side Content */
+        .about-text {
+            padding: 60px 50px;
+            background: #111;
+        }
+
+        .about-text .section-title span {
+            color: #fbb03b;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 16px;
+        }
+
+        .about-text .section-title h2 {
+            font-size: 38px;
+            font-weight: 800;
+        }
+
+        .at-desc p {
+            margin-top: 20px;
+            color: #ddd;
+            line-height: 28px;
+            font-size: 16px;
+        }
+
+        /* Skill Bars */
+        .about-bar .ab-item {
+            margin-top: 25px;
+        }
+
+        .about-bar p {
+            font-size: 16px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        /* Bar Filler */
+        .barfiller {
+            width: 100%;
+            height: 10px;
+            background: #333;
+            border-radius: 5px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .barfiller .fill {
+            height: 100%;
+            background: #fbb03b;
+            width: 0;
+            border-radius: 5px;
+            transition: width 1.6s ease-in-out;
+        }
+
+        .barfiller .tip {
+            position: absolute;
+            right: 0;
+            top: -25px;
+            background: #fbb03b;
+            color: #000;
+            padding: 3px 6px;
+            border-radius: 5px;
+            font-weight: 700;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .about-text {
+                padding: 40px 30px;
+            }
+
+            .about-video {
+                min-height: 350px;
+            }
+
+            .about-text .section-title h2 {
+                font-size: 32px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .aboutus-section {
+                padding: 50px 0;
+            }
+
+            .about-video {
+                min-height: 300px;
+            }
+
+            .at-desc p {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .about-text .section-title h2 {
+                font-size: 28px;
+            }
+
+            .about-video .play-btn {
+                font-size: 20px;
+                padding: 14px 18px;
+            }
+        }
+
+
+
+        /* TEAM SECTION MAIN */
+        .team-area {
+            padding-top: 50px;
+            padding-bottom: 120px;
+        }
+
+        /* TEAM CARD */
+        .single-team {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            transition: all .4s ease;
+        }
+
+        .single-team:hover {
+            transform: translateY(-10px);
+        }
+
+        /* IMAGE */
+        .team-img img {
+            width: 100%;
+            display: block;
+            border-radius: 15px;
+            transition: .4s ease-in-out;
+        }
+
+        /* DARK OVERLAY ON HOVER */
+        .single-team:hover .team-img img {
+            transform: scale(1.08);
+            filter: brightness(60%);
+        }
+
+        /* CAPTION BOX */
+        .team-caption {
+            position: absolute;
+            bottom: -60px;
+            left: 0;
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+            transition: all .4s ease;
+            opacity: 0;
+        }
+
+        .single-team:hover .team-caption {
+            bottom: 20px;
+            opacity: 1;
+        }
+
+        /* DESIGNATION */
+        .team-caption span {
+            font-size: 15px;
+            color: #fbb03b;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* NAME */
+        .team-caption h3 a {
+            color: #fff;
+            font-size: 24px;
+            font-weight: 700;
+            transition: .3s ease;
+        }
+
+        /* Name hover glow */
+        .team-caption h3 a:hover {
+            color: #fbb03b;
+            text-shadow: 0 0 10px #fbb03b;
+        }
+
+        /* SOCIAL ICONS */
+        .team-social {
+            margin-top: 15px;
+        }
+
+        .team-social ul {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .team-social ul li a {
+            width: 38px;
+            height: 38px;
+            background: rgba(255, 255, 255, 0.15);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            color: #fff;
+            transition: .3s ease;
+            font-size: 16px;
+        }
+
+        /* Hover glow */
+        .team-social ul li a:hover {
+            background: #fbb03b;
+            color: #000;
+            transform: scale(1.15);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 991px) {
+            .team-caption h3 a {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .team-area {
+                padding-bottom: 80px;
+            }
+
+            .team-caption {
+                bottom: 10px;
+                opacity: 1;
+            }
+
+            .single-team:hover .team-img img {
+                transform: scale(1.03);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .team-caption span {
+                font-size: 13px;
+            }
+
+            .team-social ul li a {
+                width: 34px;
+                height: 34px;
+            }
+        }
+
+
+        /* Banner Section Styles */
+        .banner-section {
+            position: relative;
+            width: 100%;
+            padding: 150px 0;
+            background-size: cover;
+            background-position: center center;
+            background-attachment: fixed;
+            /* Fixed Parallax Effect */
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Dark overlay */
+        .banner-section .banner-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: 1;
+        }
+
+        .bs-text {
+            position: relative;
+            z-index: 2;
+            color: #fff;
+        }
+
+        .bs-text h2 {
+            font-size: 48px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .bt-tips {
+            font-size: 20px;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+
+        /* Button style */
+        .primary-btn {
+            display: inline-block;
+            padding: 14px 36px;
+            background: #ff4747;
+            color: #fff;
+            font-size: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s ease-in-out;
+        }
+
+        .primary-btn:hover {
+            background: #ff2626;
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(255, 71, 71, 0.4);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .banner-section {
+                padding: 100px 20px;
+                background-attachment: scroll;
+                /* Fix mobile issue */
+            }
+
+            .bs-text h2 {
+                font-size: 32px;
+            }
+
+            .bt-tips {
+                font-size: 16px;
+            }
+
+            .primary-btn {
+                padding: 12px 28px;
+                font-size: 16px;
+            }
+        }
+
+
+
+        /* ===========================
+   GET IN TOUCH SECTION STYLE
+=========================== */
+        .gettouch-section {
+            background: #fff;
+            padding: 60px 0;
+            color: #fff;
+        }
+
+        .gettouch-section .gt-text {
+            background: #1a1a1a;
+            padding: 30px 25px;
+            text-align: center;
+            border-radius: 12px;
+            transition: 0.4s ease;
+            border: 1px solid #222;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .gettouch-section .gt-text:hover {
+            transform: translateY(-10px);
+            background: #fbb03b;
+            color: #000;
+            border-color: #fbb03b;
+            box-shadow: 0 10px 30px rgba(251, 176, 59, 0.3);
+        }
+
+        /* Icon Style */
+        .gettouch-section .gt-text i {
+            font-size: 50px;
+            color: red;
+            margin-bottom: 15px;
+            display: inline-block;
+            transition: 0.4s ease;
+        }
+
+        .gettouch-section .gt-text:hover i {
+            color: #000;
+            transform: scale(1.2);
+        }
+
+        /* Text */
+        .gettouch-section .gt-text p,
+        .gettouch-section .gt-text ul li {
+            font-size: 16px;
+            margin: 5px 0;
+            color: #ccc;
+            transition: 0.4s ease;
+        }
+
+        .gettouch-section .gt-text:hover p,
+        .gettouch-section .gt-text:hover ul li {
+            color: #000;
+        }
+
+        /* Phone Numbers List */
+        .gettouch-section .gt-text ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        /* ===========================
+       RESPONSIVE DESIGN
+============================== */
+
+        /* Tablets */
+        @media (max-width: 992px) {
+            .gettouch-section .gt-text {
+                margin-bottom: 20px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .gettouch-section {
+                padding: 40px 0;
+            }
+
+            .gettouch-section .gt-text {
+                padding: 25px 20px;
+            }
+        }
+
+        /* Small Mobile */
+        @media (max-width: 480px) {
+            .gettouch-section .gt-text i {
+                font-size: 28px;
+            }
+
+            .gettouch-section .gt-text p,
+            .gettouch-section .gt-text ul li {
+                font-size: 14px;
+            }
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- ? Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo3.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader Start -->
+    <header>
+        <!--? Header Start -->
+        <div class="header-area header-transparent">
+            <div class="main-header header-sticky">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <!-- Logo -->
+                        <div class="col-xl-2 col-lg-2 col-md-1">
+                            <div class="logo">
+                                <a href="index.html"><img src="assets/img/logo3.png" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-xl-10 col-lg-10 col-md-10">
+                            <div class="menu-main d-flex align-items-center justify-content-end">
+                                <!-- Main-menu -->
+                                <div class="main-menu f-right d-none d-lg-block">
+                                    <nav>
+                                        <ul id="navigation">
+                                            <li><a href="index.html">Home</a></li>
+                                            <li><a href="about.html">About</a></li>
+                                            <li><a href="schedule.html">Classes</a></li>
+                                            <li><a href="services.html">Services</a></li>
+                                            <li><a href="gallery.html">gallery</a></li>
+                                            <li><a href="contact.html">Contact</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- Mobile Menu -->
+                        <div class="col-12">
+                            <div class="mobile_menu d-block d-lg-none"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Header End -->
+    </header>
+    <main>
+        <!--? Hero Start -->
+        <!-- About Us Banner Section -->
+        <div class="slider-area2">
+            <div class="slider-height2 d-flex align-items-center justify-content-center">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-xl-12 text-center">
+                            <div class="hero-cap hero-cap2 pt-70">
+                                <h2>About Us</h2>
+
+                                <!-- Home Button -->
+                                <a href="index.html" class="home-btn"> Home</a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero End -->
+
+        <!--? About Area Start -->
+        <section class="about-area section-padding30">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-12">
+                        <!-- about-img -->
+                        <div class="about-img">
+                            <img src="assets/img/aa1.jpg" alt="">
+
+                            <!-- Hover Overlay -->
+                            <div class="about-overlay">
+                                <div class="trainer-name">Ubaald Gym</div>
+
+                                <div class="social-icons">
+                                    <a href="https://www.facebook.com/ubaald.gym.7/" target="_blank">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+
+                                    <a href="https://instagram.com" target="_blank">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+
+                                    <a href="https://youtube.com" target="_blank">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+
+                                    <!-- WhatsApp -->
+                                    <a href="https://wa.me/9487851243" target="_blank">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </a>
+
+                                    <!-- Gmail -->
+                                    <a href="mailto:ubaaldgym@gmail.com">
+                                        <i class="fa fa-envelope"></i>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-lg-6 col-md-12">
+                        <div class="about-caption">
+                            <!-- Section Tittle -->
+                            <div class="section-tittle section-tittle3 mb-35">
+                                <span>ABOUT oUR GYM</span>
+                                <h2>Elite Training. Advanced Equipment. Real Results.</h2>
+                            </div>
+                            <p class="pera-top">Ubaald Gym was founded with one clear purpose — to transform lives
+                                through fitness.
+                                What started as a small training space with limited equipment has now grown into one of
+                                the most trusted fitness centers in the city. From day one, our mission has remained the
+                                same:
+                                Build Strength. Build Confidence. Build Yourself.</p>
+                            <p class="mb-65 pera-bottom">“Years ago, Ubaald Gym was just an idea—an empty space and a
+                                dream of creating a fitness family. With passion, hard work, and unwavering belief, that
+                                dream grew into a thriving gym where people push limits, break barriers, and discover
+                                the best version of themselves.”</p>
+                            <a href="from.html" class="btn">became a member</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="aboutus-section">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-6 p-0">
+                        <div class="about-video">
+                            <img src="assets/img/aa1.jpg" alt="About Us" class="img-fluid">
+                            <a href="https://www.youtube.com/watch?v=EzKkl64rRbM" class="play-btn video-popup">
+                                <i class="fa fa-caret-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 p-0">
+                        <div class="about-text">
+                            <div class="section-title">
+                                <span>
+                                    <h2>What we have done</h2>
+                                </span>
+
+                            </div>
+                            <div class="at-desc">
+                                <p>
+                                    At Ubaald Gym, we believe fitness is more than a routine — it's a lifestyle.
+                                    Over the years, we have helped hundreds transform their bodies and minds through
+                                    structured workout programs, professional training, and a motivating environment.
+                                    Our team is dedicated to ensuring every member reaches their fullest potential with
+                                    modern equipment, expert guidance, and personalised fitness plans.
+                                </p>
+                            </div>
+
+                            <div class="about-bar">
+                                <div class="ab-item">
+                                    <p>Body Building</p>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" data-percentage="80">
+                                            <span class="progress-text">0%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="ab-item">
+                                    <p>Training</p>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" data-percentage="85">
+                                            <span class="progress-text">0%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="ab-item">
+                                    <p>Fitness</p>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" data-percentage="75">
+                                            <span class="progress-text">0%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About-2 Area End -->
+
+        <!--? Want To work -->
+        <section class="wantToWork-area w-padding">
+            <div class="container">
+                <div class="row align-items-end justify-content-between">
+                    <div class="col-lg-6 col-md-9 col-sm-9">
+                        <div class="section-tittle">
+                            <span>oUR TEAM MAMBERS</span>
+                            <h2>Our Most Exprienced Trainers</h2>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2 col-md-3">
+                        <a href="services.html" class="btn wantToWork-btn f-right">More Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Want To work End -->
+
+        <!--? Team Ara Start -->
+        <div class="team-area pb-150">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <div class="single-team mb-30">
+                            <div class="team-img">
+                                <img src="assets/img/gallery/team1.png" alt="">
+                                <div class="team-caption">
+                                    <span>Creative derector</span>
+                                    <h3><a href="#">Jhon Sunsaev</a></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <div class="single-team mb-30">
+                            <div class="team-img">
+                                <img src="assets/img/gallery/team2.png" alt="">
+                                <div class="team-caption">
+                                    <span>Creative derector</span>
+                                    <h3><a href="#">Jhon Sunsaev</a></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <div class="single-team mb-30">
+                            <div class="team-img">
+                                <img src="assets/img/gallery/team3.png" alt="">
+                                <div class="team-caption">
+                                    <span>Creative derector</span>
+                                    <h3><a href="#">Jhon Sunsaev</a></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team Ara End -->
+
+        <section class="banner-section set-bg" data-setbg="assets/img/gallery/team1.png">
+            <div class="banner-overlay"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center">
+                        <div class="bs-text">
+                            <h2>registration now to get more deals</h2>
+                            <div class="bt-tips">Where health, beauty and fitness meet.</div>
+                            <a href="from.html" class="primary-btn btn-normal">Appointment</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Get In Touch Section Begin -->
+        <div class="gettouch-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="gt-text">
+                           <i class="fa-solid fa-location-dot"></i>
+                            <p>333 Middle Winchendon Rd, Rindge,<br /> NH 03461</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="gt-text">
+                            <i class="fa fa-mobile"></i>
+                            <ul>
+                                <li>125-711-811</li>
+                                <li>125-668-886</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="gt-text email">
+                            <i class="fa fa-envelope"></i>
+                            <p>Support.gymcenter@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Get In Touch Section End -->
+
+    </main>
+
+    <footer>
+        <!--? Footer Start-->
+        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+            <div class="container">
+                <div class="footer-top footer-padding">
+                    <!-- Footer Menu -->
+                    <div class="row d-flex justify-content-between">
+                        <div class="col-xl-2 col-lg-2 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Useful links</h4>
+                                    <ul>
+                                        <li><a href="about.html">About</a></li>
+                                        <li><a href="gallery.html">Gallery</a></li>
+                                        <li><a href="services.html">Services</a></li>
+                                        <li><a href="schedule.html">Classes</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Open hour</h4>
+                                    <ul>
+                                        <li><a href="#">Weekdays (Mon–Fri): 5 AM – 9 AM</a></li>
+                                        <li><a href="#">Weekdays (Mon–Fri): 4 PM – 9 PM</a></li>
+                                        <li><a href="#">Saturday: 5 AM – 9 AM & 4 PM – 9 PM</a></li>
+                                        <li><a href="#">Sunday: Holiday</a></li>
+                                    </ul>
+
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Support</h4>
+                                    <ul>
+                                        <li><a href="#">Login</a></li>
+                                        <li><a href="#">My account</a></li>
+                                        <li><a href="#">Subscribe</a></li>
+                                        <li><a href="#">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-md-5 col-sm-6">
+                            <div class="single-footer-caption mb-50">
+                                <!-- logo -->
+                                <div class="footer-logo">
+                                    <a href="index.html"><img src="assets/img/logo3.png" alt=""
+                                            style="width: 200px;"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <div class="row d-flex align-items-center">
+                        <div class="col-lg-12">
+                            <div class="footer-copy-right text-center">
+                                <p class="footer-text">
+
+                                    Copyright © 2025 Ubaald Gym. All Rights Reserved.
+                                    <br>
+                                    Designed & Developed by <span class="dev-name"><a
+                                            href="https://jebindevp.github.io/My-Protifolio/">Jebin Devp</a></span>.
+                                </p>
+
+                                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End-->
+    </footer>
+    <!-- Scroll Up -->
+    <div id="back-top">
+        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
+    </div>
+
+    <!-- JS here -->
+    <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <!-- Jquery, Popper, Bootstrap -->
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Jquery Mobile Menu -->
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+
+    <!-- Jquery Slick , Owl-Carousel Plugins -->
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <!-- One Page, Animated-HeadLin -->
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/animated.headline.js"></script>
+    <script src="assets/js/jquery.magnific-popup.js"></script>
+
+    <!-- Date Picker -->
+    <script src="assets/js/gijgo.min.js"></script>
+    <!-- Nice-select, sticky -->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+
+    <!-- counter , waypoint, Hover Direction-->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.countdown.min.js"></script>
+    <script src="assets/js/hover-direction-snake.min.js"></script>
+
+    <!-- contact js -->
+    <script src="assets/js/contact.js"></script>
+    <script src="assets/js/jquery.form.js"></script>
+    <script src="assets/js/jquery.validate.min.js"></script>
+    <script src="assets/js/mail-script.js"></script>
+    <script src="assets/js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Jquery Plugins, main Jquery -->
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/main.js"></script>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const fills = document.querySelectorAll(".progress-fill");
+
+            fills.forEach(fill => {
+                let percent = fill.getAttribute("data-percentage");
+                let counter = 0;
+
+                // Animate bar width
+                fill.style.width = percent + "%";
+
+                // Count-up text animation
+                let interval = setInterval(() => {
+                    if (counter >= percent) {
+                        clearInterval(interval);
+                    } else {
+                        counter++;
+                        fill.querySelector(".progress-text").innerText = counter + "%";
+                    }
+                }, 20);
+            });
+        });
+    </script>
+
+    <script>
+        $('.set-bg').each(function () {
+            var bg = $(this).data('setbg');
+            $(this).css('background-image', 'url(' + bg + ')');
+        });
+
+    </script>
+
+
+</body>
+
+<!-- Mirrored from themewagon.github.io/fitnessclub/about.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 23 Nov 2025 15:36:20 GMT -->
+
+</html>
