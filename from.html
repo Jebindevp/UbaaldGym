@@ -8,11 +8,11 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title> Health & Fitness | Template </title>
+    <title> Ubaald Gym</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="manifest" href="site.html">
-    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo3.png">
 
     <!-- CSS here -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -28,6 +28,10 @@
     <link rel="stylesheet" href="assets/css/slick.css">
     <link rel="stylesheet" href="assets/css/nice-select.css">
     <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
 
     <style>
@@ -203,14 +207,28 @@
             position: relative;
         }
 
+        /* Parallax Background Image Section */
         .slider-height2 {
-            background-image: url("assets/img/bb1.jpg");
-            /* 🔹 change your bg image */
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            height: 350px;
+            height: 500px;
+            /* Fixed Height */
+            min-height: 500px;
+            background: url("assets/img/bb11.jpg") center/cover no-repeat;
+            background-attachment: fixed;
+            /* Parallax */
             position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* Overlay */
+        .slider-height2::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: 1;
         }
 
         .hero-cap2 h2 {
@@ -544,7 +562,7 @@
                     <div class="col-lg-6 col-md-12">
                         <div class="map-wrapper">
                             <iframe
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.482175602238!2d77.5946!3d11.0587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDAzJzMxLjMiTiA3N8KwMzUnNDQuNiJF!5e0!3m2!1sen!2sin!4v1700000000000"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d375.94623418211773!2d77.29512222111224!3d8.262981050070774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f9c494f9b8cb%3A0xcb1cd91084564310!2sAddress%20Bites%20cafe!5e1!3m2!1sen!2sin!4v1764079516586!5m2!1sen!2sin"
                                 allowfullscreen="" loading="lazy">
                             </iframe>
                         </div>
@@ -568,15 +586,22 @@
                                         <input type="text" id="phone" placeholder="Phone Number" required>
                                     </div>
 
-                                    <div class="col-md-6" style="color: black;">
+                                    <div class="col-md-6" style="color:red;">
                                         <select id="service">
-                                            <option value="Boxing Training">Boxing Training</option>
+                                            <option value="Boxing Training">Best Alternatives for “Training”</option>
                                             <option value="Fitness Coaching">Fitness Coaching</option>
                                             <option value="Personal Training">Personal Training</option>
+                                            <option value="Strength Coaching">Strength Coaching</option>
+                                            <option value="Gym Instructor">Gym Instructor</option>
+                                            <option value="Mass Building Training">Mass Building Training</option>
+                                            <option value="Slim Fit Training">Slim Fit Training</option>
+                                            <option value="Fitness Boxing">Fitness Boxing</option>
+                                            <option value="Sports Injury Treatment">Sports Injury Treatment</option>
+                                            <option value="Self-Defense Karate">Self-Defense Karate</option>
                                         </select>
                                     </div>
 
-                                    <div class="col-md-6">
+                                    <div class="col-md-6" style="margin-top: 20px;">
                                         <input type="email" id="email" placeholder="Email Address">
                                     </div>
 
@@ -604,7 +629,7 @@
                 <div class="row">
                     <div class="col-md-4">
                         <div class="gt-text">
-                            <i class="fa fa-map-marker"></i>
+                            <i class="fa-solid fa-location-dot"></i>
                             <p>333 Middle Winchendon Rd, Rindge,<br /> NH 03461</p>
                         </div>
                     </div>
@@ -632,7 +657,7 @@
 
     <footer>
         <!--? Footer Start-->
-        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+        <div class="footer-area section-bg" data-background="assets/img/bb1.jpg">
             <div class="container">
                 <div class="footer-top footer-padding">
                     <!-- Footer Menu -->
@@ -642,6 +667,7 @@
                                 <div class="footer-tittle">
                                     <h4>Useful links</h4>
                                     <ul>
+                                        <li><a href="index.html">Home</a></li>
                                         <li><a href="about.html">About</a></li>
                                         <li><a href="gallery.html">Gallery</a></li>
                                         <li><a href="services.html">Services</a></li>

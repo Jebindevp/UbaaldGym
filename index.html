@@ -233,7 +233,7 @@
 
         /* Background Images */
         .slide:nth-child(1) {
-            background-image: url("gym1.jpg");
+            background-image: url("assets/img/cc2.jpg");
         }
 
         .slide:nth-child(2) {
@@ -313,6 +313,48 @@
                 opacity: 1;
             }
         }
+
+        .primary-btn {
+            display: inline-block;
+            padding: 14px 35px;
+            background: linear-gradient(135deg, #ff4500, #ff7a00);
+            color: #fff;
+            font-weight: 500;
+            font-size: 16px;
+            border-radius: 50px;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 12px rgba(255, 69, 0, 0.3);
+        }
+
+        /* Hover Effect */
+        .primary-btn:hover {
+            background: linear-gradient(135deg, #ff7a00, #ff4500);
+            box-shadow: 0 6px 20px rgba(255, 69, 0, 0.45);
+            transform: translateY(-3px);
+            color: #fff;
+        }
+
+        /* Button Responsive */
+        @media (max-width: 768px) {
+            .primary-btn {
+                padding: 12px 28px;
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .primary-btn {
+                display: block;
+                width: 100%;
+                text-align: center;
+                padding: 14px 0;
+                font-size: 16px;
+            }
+        }
+
 
         /* ------------------------------------------
     RESPONSIVENESS
@@ -483,15 +525,24 @@
         }
 
         .about-caption .btn {
-            background: #fbb03b;
-            color: #000;
+            background: red;
+            color: white;
             font-weight: 700;
             padding: 12px 30px;
             border-radius: 5px;
             transition: 0.3s;
             height: 50px;
 
+            /* Center text properly */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            /* Optional for better look */
+            text-align: center;
+            font-size: 16px;
         }
+
 
         .about-caption .btn:hover {
             background: #000;
@@ -1284,6 +1335,9 @@
                     <div class="slide-content">
                         <div class="subtitle">Ubaald Gym</div>
                         <h1>Build Strength. <br>Build Confidence. <br> Build Yourself.</h1>
+                        <a href="from.html" class="primary-btn btn-normal">Appointment</a>
+
+
                     </div>
                 </div>
             </div>
@@ -1357,7 +1411,7 @@
         <!-- About-2 Area End -->
 
         <!--? Services Area Start -->
-        <section class="services-area pt-100 pb-150 section-bg" data-background="assets/img/gallery/section_bg01.png">
+        <section class="services-area pt-100 pb-150 section-bg" data-background="assets/img/cc3.jpg">
 
             <!-- Heading -->
             <section class="wantToWork-area w-padding">
@@ -1449,7 +1503,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="single-team mb-30">
                             <div class="team-img">
-                                <img src="assets/img/gallery/team1.png" alt="">
+                                <img src="assets/img/tt1.jpg" alt="">
                                 <div class="team-caption">
                                     <span>Creative derector</span>
                                     <h3><a href="#">Jhon Sunsaev</a></h3>
@@ -1460,7 +1514,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="single-team mb-30">
                             <div class="team-img">
-                                <img src="assets/img/gallery/team2.png" alt="">
+                                <img src="assets/img/tt2.jpg" alt="">
                                 <div class="team-caption">
                                     <span>Creative derector</span>
                                     <h3><a href="#">Jhon Sunsaev</a></h3>
@@ -1471,7 +1525,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="single-team mb-30">
                             <div class="team-img">
-                                <img src="assets/img/gallery/team3.png" alt="">
+                                <img src="assets/img/tt3.jpg" alt="">
                                 <div class="team-caption">
                                     <span>Creative derector</span>
                                     <h3><a href="#">Jhon Sunsaev</a></h3>
@@ -1485,7 +1539,7 @@
         <!-- Team Ara End -->
 
         <!-- Class Timetable Section Begin -->
-        <section class="class-timetable-section spad">
+        <section class="class-timetable-section spad" data-background="assets/img/cc4.jpg">
             <div class="container">
                 <div class="row">
                     <div class="col-lg-6">
@@ -1498,9 +1552,9 @@
                         <div class="table-controls">
                             <ul>
                                 <li class="active" data-tsfilter="all">All event</li>
-                                <li data-tsfilter="fitness">Fitness tips</li>
+                                <!-- <li data-tsfilter="fitness">Fitness tips</li>
                                 <li data-tsfilter="motivation">Motivation</li>
-                                <li data-tsfilter="workout">Workout</li>
+                                <li data-tsfilter="workout">Workout</li> -->
                             </ul>
                         </div>
                     </div>
@@ -1523,112 +1577,138 @@
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td class="class-time">6.00am - 8.00am</td>
+                                        <td class="class-time">5.00am - 7.00am</td>
                                         <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>WEIGHT LOOSE</h5>
-                                            <span>RLefew D. Loee</span>
+                                            <h5>PUSH</h5>
+                                            <span>CHEST</span>
                                         </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="fitness">
-                                            <h5>Cardio</h5>
-                                            <span>RLefew D. Loee</span>
-                                        </td>
-                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>Yoga</h5>
-                                            <span>Keaf Shen</span>
-                                        </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="fitness">
-                                            <h5>Fitness</h5>
-                                            <span>Kimberly Stone</span>
-                                        </td>
-                                        <td class="dark-bg blank-td"></td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                            <h5>Boxing</h5>
-                                            <span>Rachel Adam</span>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                            <h5>PULL</h5>
+                                            <span>BICEPS</span>
                                         </td>
                                         <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>Body Building</h5>
-                                            <span>Robert Cage</span>
+                                            <h5>PUSH</h5>
+                                            <span>SHOLDER</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                            <h5>PUSH</h5>
+                                            <span>CHEST</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PULL</h5>
+                                            <span>BICEPS</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PUSH</h5>
+                                            <span>SHOLDER</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>Holiday</h5>
+                                            <span>Rest Body</span>
                                         </td>
                                     </tr>
                                     <tr>
-                                        <td class="class-time">10.00am - 12.00am</td>
-                                        <td class="blank-td"></td>
+                                        <td class="class-time">7.00am - 9.00am</td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>PUSH</h5>
+                                            <span>BACK</span>
+                                        </td>
                                         <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
-                                            <h5>Fitness</h5>
-                                            <span>Kimberly Stone</span>
+                                            <h5>PULL</h5>
+                                            <span>TRICEPS</span>
                                         </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>WEIGHT LOOSE</h5>
-                                            <span>RLefew D. Loee</span>
+                                        <td class="dark-bg dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>PULL</h5>
+                                            <span>ABS</span>
                                         </td>
-                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
-                                            <h5>Cardio</h5>
-                                            <span>RLefew D. Loee</span>
-                                        </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>Body Building</h5>
-                                            <span>Robert Cage</span>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                            <h5>PUSH</h5>
+                                            <span>BACK</span>
                                         </td>
                                         <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
-                                            <h5>Karate</h5>
-                                            <span>Donald Grey</span>
+                                            <h5>PULL</h5>
+                                            <span>TRICEPS</span>
                                         </td>
-                                        <td class="blank-td"></td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PULL</h5>
+                                            <span>ABS</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>Holiday</h5>
+                                            <span>Rest Body</span>
+                                        </td>
                                     </tr>
                                     <tr>
-                                        <td class="class-time">5.00pm - 7.00pm</td>
-                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
-                                            <h5>Boxing</h5>
-                                            <span>Rachel Adam</span>
-                                        </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                            <h5>Karate</h5>
-                                            <span>Donald Grey</span>
+                                        <td class="class-time">10.00am - 03.00pm</td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness" colspan="6">
+                                            <h5>Ladies Workout Time</h5>
+                                            <span>Exclusive Slot for Women</span><br>
                                         </td>
                                         <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>Body Building</h5>
-                                            <span>Robert Cage</span>
+                                            <h5>Holiday</h5>
+                                            <span>Rest Body</span>
                                         </td>
-                                        <td class="blank-td"></td>
-                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>Yoga</h5>
-                                            <span>Keaf Shen</span>
-                                        </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                            <h5>Cardio</h5>
-                                            <span>RLefew D. Loee</span>
-                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="class-time">4.00pm - 6.00pm</td>
                                         <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
-                                            <h5>Fitness</h5>
-                                            <span>Kimberly Stone</span>
+                                            <h5>PUSH</h5>
+                                            <span>CHEST</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PULL</h5>
+                                            <span>BICEPS</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>PULL</h5>
+                                            <span>LEGS</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>PULL</h5>
+                                            <span>TRICEPS</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>PULL</h5>
+                                            <span>TRICEPS</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PULL</h5>
+                                            <span>FOREARM</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>Holiday</h5>
+                                            <span>Rest Body</span>
                                         </td>
                                     </tr>
                                     <tr>
                                         <td class="class-time">7.00pm - 9.00pm</td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                            <h5>Cardio</h5>
-                                            <span>RLefew D. Loee</span>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PUSH</h5>
+                                            <span>SHOLDER</span>
                                         </td>
-                                        <td class="dark-bg blank-td"></td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="fitness">
-                                            <h5>Boxing</h5>
-                                            <span>Rachel Adam</span>
-                                        </td>
-                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>Yoga</h5>
-                                            <span>Keaf Shen</span>
-                                        </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                            <h5>Karate</h5>
-                                            <span>Donald Grey</span>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PULL</h5>
+                                            <span>FOREARM</span>
                                         </td>
                                         <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
-                                            <h5>Boxing</h5>
-                                            <span>Rachel Adam</span>
+                                            <h5>PULL</h5>
+                                            <span>ABS</span>
                                         </td>
-                                        <td class="hover-bg ts-meta" data-tsmeta="workout">
-                                            <h5>WEIGHT LOOSE</h5>
-                                            <span>RLefew D. Loee</span>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>PUSH</h5>
+                                            <span>BACK</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                            <h5>PUSH</h5>
+                                            <span>CHEST</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                            <h5>PULL</h5>
+                                            <span>LEGS</span>
+                                        </td>
+                                        <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                            <h5>Holiday</h5>
+                                            <span>Rest Body</span>
                                         </td>
                                     </tr>
                                 </tbody>
@@ -1653,13 +1733,13 @@
                     <div class="ts_item">
                         <div class="testimonial-card">
                             <div class="ti_pic">
-                                <img src="assets/img/aa1.jpg" alt="Client">
+                                <img src="assets/img/gg1.jpg" alt="Client">
                             </div>
                             <p class="ti_msg" style="color: white;">
-                                “Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt magni
-                                maxime voluptatibus quae molestias.”
+                                “Excellent equipment, clean space, and well-structured workout plans.
+                                I started seeing results within weeks!”
                             </p>
-                            <h5 class="ti_name" style="color: rgb(195, 228, 7);">Marshmello Gomez</h5>
+                            <h5 class="ti_name" style="color: rgb(195, 228, 7);">Arun Kumar</h5>
                             <div class="tt-rating">
                                 <i class="fa fa-star"></i><i class="fa fa-star"></i>
                                 <i class="fa fa-star"></i><i class="fa fa-star"></i>
@@ -1672,13 +1752,32 @@
                     <div class="ts_item">
                         <div class="testimonial-card">
                             <div class="ti_pic">
-                                <img src="img/testimonial/testimonial-2.jpg" alt="Client">
+                                <img src="assets/img/gg2.jpg" alt="Client">
                             </div>
                             <p class="ti_msg" style="color: white;">
-                                “Quis ipsum suspendisse ultrices gravida risus commodo viverra maecenas
-                                accumsan lacus vel facilisis.”
+                                “Ubaald Gym completely transformed my fitness journey.
+                                The trainers are supportive, and the environment motivates me every day.”
                             </p>
-                            <h5 class="ti_name" style="color: rgb(214, 228, 8);">Jenny Wilson</h5>
+                            <h5 class="ti_name" style="color: rgb(214, 228, 8);">Rahul M</h5>
+                            <div class="tt-rating">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                <i class="fa fa-star-half-o"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="ts_item">
+                        <div class="testimonial-card">
+                            <div class="ti_pic">
+                                <img src="assets/img/gg3.jpg" alt="Client">
+                            </div>
+                            <p class="ti_msg" style="color: white;">
+                                “Ubaald Gym completely transformed my fitness routine.
+                                The trainers are supportive and the environment is highly motivating.”
+                            </p>
+                            <h5 class="ti_name" style="color: rgb(214, 228, 8);">Maria</h5>
                             <div class="tt-rating">
                                 <i class="fa fa-star"></i><i class="fa fa-star"></i>
                                 <i class="fa fa-star"></i><i class="fa fa-star"></i>
@@ -1700,7 +1799,7 @@
                     <div class="col-lg-6 col-md-12">
                         <div class="map-wrapper">
                             <iframe
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.482175602238!2d77.5946!3d11.0587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDAzJzMxLjMiTiA3N8KwMzUnNDQuNiJF!5e0!3m2!1sen!2sin!4v1700000000000"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d375.94623418211773!2d77.29512222111224!3d8.262981050070774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f9c494f9b8cb%3A0xcb1cd91084564310!2sAddress%20Bites%20cafe!5e1!3m2!1sen!2sin!4v1764079516586!5m2!1sen!2sin"
                                 allowfullscreen="" loading="lazy">
                             </iframe>
                         </div>
@@ -1724,15 +1823,22 @@
                                         <input type="text" id="phone" placeholder="Phone Number" required>
                                     </div>
 
-                                    <div class="col-md-6" style="color: black;">
+                                    <div class="col-md-6" style="color:red;">
                                         <select id="service">
-                                            <option value="Boxing Training">Boxing Training</option>
+                                            <option value="Boxing Training">Best Alternatives for “Training”</option>
                                             <option value="Fitness Coaching">Fitness Coaching</option>
                                             <option value="Personal Training">Personal Training</option>
+                                            <option value="Strength Coaching">Strength Coaching</option>
+                                            <option value="Gym Instructor">Gym Instructor</option>
+                                            <option value="Mass Building Training">Mass Building Training</option>
+                                            <option value="Slim Fit Training">Slim Fit Training</option>
+                                            <option value="Fitness Boxing">Fitness Boxing</option>
+                                            <option value="Sports Injury Treatment">Sports Injury Treatment</option>
+                                            <option value="Self-Defense Karate">Self-Defense Karate</option>
                                         </select>
                                     </div>
 
-                                    <div class="col-md-6">
+                                    <div class="col-md-6" style="margin-top: 20px;">
                                         <input type="email" id="email" placeholder="Email Address">
                                     </div>
 
@@ -1760,7 +1866,7 @@
                 <div class="row">
                     <div class="col-md-4">
                         <div class="gt-text">
-                           <i class="fa-solid fa-location-dot"></i>
+                            <i class="fa-solid fa-location-dot"></i>
                             <p>333 Middle Winchendon Rd, Rindge,<br /> NH 03461</p>
                         </div>
                     </div>
@@ -1787,7 +1893,7 @@
     </main>
     <footer>
         <!--? Footer Start-->
-        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+        <div class="footer-area section-bg" data-background="assets/img/bb1.jpg">
             <div class="container">
                 <div class="footer-top footer-padding">
                     <!-- Footer Menu -->
@@ -1797,6 +1903,7 @@
                                 <div class="footer-tittle">
                                     <h4>Useful links</h4>
                                     <ul>
+                                        <li><a href="index.html">Home</a></li>
                                         <li><a href="about.html">About</a></li>
                                         <li><a href="gallery.html">Gallery</a></li>
                                         <li><a href="services.html">Services</a></li>
@@ -1851,7 +1958,7 @@
                         <div class="col-lg-12">
                             <div class="footer-copy-right text-center">
                                 <p class="footer-text">
-                                    
+
                                     Copyright © 2025 Ubaald Gym. All Rights Reserved.
                                     <br>
                                     Designed & Developed by <span class="dev-name"><a

@@ -202,14 +202,22 @@
             width: 100%;
         }
 
+        /* Parallax Background Image Section */
         .slider-height2 {
-            height: 300px;
-            background: url("assets/img/bb2.jpg") center center/cover no-repeat fixed;
+            height: 500px;
+            /* Fixed Height */
+            min-height: 500px;
+            background: url("assets/img/bb8.jpg") center/cover no-repeat;
+            background-attachment: fixed;
+            /* Parallax */
             position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             overflow: hidden;
         }
 
-        /* Dark Overlay */
+        /* Overlay */
         .slider-height2::before {
             content: "";
             position: absolute;
@@ -482,7 +490,7 @@
             width: 100%;
             transition: transform 0.6s ease;
             border-radius: 0;
-            height:300px;
+            height: 300px;
         }
 
         /* Zoom on hover */
@@ -594,6 +602,57 @@
                 font-size: 18px;
             }
         }
+
+
+
+        /* Wrapper Section */
+        .wantToWork-area {
+            padding: 80px 0;
+        }
+
+        /* Main Button Style */
+        .wantToWork-btn {
+            display: flex;
+            justify-content: center;
+            /* Centers text horizontally */
+            align-items: center;
+            /* Centers text vertically */
+            text-align: center;
+
+            background: #ff4500;
+            color: #fff;
+            font-weight: 700;
+            padding: 12px 30px;
+            border-radius: 50px;
+
+            transition: 0.3s ease;
+            width: 100%;
+            /* Makes it responsive inside small columns */
+        }
+
+        /* Hover Effect */
+        .wantToWork-btn:hover {
+            background: #ffffff;
+            color: #ff4500;
+            transform: translateY(-3px);
+            border: 2px solid #ff4500;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+
+            .wantToWork-btn {
+                margin-top: 20px;
+                font-size: 15px;
+                width: 100%;
+                padding: 12px 20px;
+                text-align: center;
+            }
+
+            .wantToWork-area .row {
+                text-align: center;
+            }
+        }
     </style>
 </head>
 
@@ -683,12 +742,14 @@
                                 <h2>PUSH YOUR LIMITS FORWARD We Offer to you</h2>
                             </div>
                         </div>
-                        <div class="col-xl-2 col-lg-2 col-md-3">
-                            <a href="services.html" class="btn wantToWork-btn f-right">More Services</a>
+
+                        <div class="col-xl-2 col-lg-2 col-md-3 col-sm-12">
+                            <a href="services.html" class="btn wantToWork-btn">More Services</a>
                         </div>
                     </div>
                 </div>
             </section>
+
             <!-- Want To work End -->
             <div class="container">
                 <div class="row">
@@ -801,13 +862,13 @@
                         <div class="section-title">
                             <span>What we do?</span>
                             <h2>PUSH YOUR LIMITS FORWARD</h2>
-                        </div>
+                        </div> 
                     </div>
-                </div>
+                </div> <br><br>
                 <div class="row">
                     <div class="col-lg-3 order-lg-1 col-md-6 p-0">
                         <div class="ss-pic">
-                            <img src="assets/img/bb2.jpg" alt="">
+                            <img src="assets/img/ii1.jpg" alt="">
                         </div>
                     </div>
                     <div class="col-lg-3 order-lg-2 col-md-6 p-0">
@@ -820,7 +881,7 @@
                     </div>
                     <div class="col-lg-3 order-lg-3 col-md-6 p-0">
                         <div class="ss-pic">
-                            <img src="assets/img/bb2.jpg" alt="">
+                            <img src="assets/img/ii2.jpg" alt="">
                         </div>
                     </div>
                     <div class="col-lg-3 order-lg-4 col-md-6 p-0">
@@ -833,7 +894,7 @@
                     </div>
                     <div class="col-lg-3 order-lg-8 col-md-6 p-0">
                         <div class="ss-pic">
-                            <img src="assets/img/bb2.jpg" alt="">
+                            <img src="assets/img/ii3.jpg" alt="">
                         </div>
                     </div>
                     <div class="col-lg-3 order-lg-7 col-md-6 p-0">
@@ -846,7 +907,7 @@
                     </div>
                     <div class="col-lg-3 order-lg-6 col-md-6 p-0">
                         <div class="ss-pic">
-                            <img src="assets/img/bb2.jpg" alt="">
+                            <img src="assets/img/ii4.jpg" alt="">
                         </div>
                     </div>
                     <div class="col-lg-3 order-lg-5 col-md-6 p-0">
@@ -866,7 +927,7 @@
 
     <footer>
         <!--? Footer Start-->
-        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+        <div class="footer-area section-bg" data-background="assets/img/bb1.jpg">
             <div class="container">
                 <div class="footer-top footer-padding">
                     <!-- Footer Menu -->

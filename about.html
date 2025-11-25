@@ -29,6 +29,9 @@
     <link rel="stylesheet" href="assets/css/nice-select.css">
     <link rel="stylesheet" href="assets/css/style.css">
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
     <style>
         /* ===============================
@@ -203,41 +206,56 @@
             width: 100%;
         }
 
-        /* Background Image with Fixed Parallax Effect */
+        /* Parallax Background Image Section */
         .slider-height2 {
-            height: 300px;
-            background: url("assets/img/bb2.jpg") center center/cover no-repeat;
+            height: 500px;
+            /* Fixed Height */
+            min-height: 500px;
+            background: url("assets/img/bb4.jpg") center/cover no-repeat;
             background-attachment: fixed;
-            /* ★ FIXED BACKGROUND */
+            /* Parallax */
             position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             overflow: hidden;
         }
 
-        /* Dark Overlay */
+        /* Overlay */
         .slider-height2::before {
             content: "";
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.6);
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
             z-index: 1;
         }
 
-        /* Heading */
-        .hero-cap2 {
+        /* Text inside slider */
+        .hero-cap {
             position: relative;
             z-index: 2;
+            color: #fff;
         }
 
-        .hero-cap2 h2 {
-            font-size: 52px;
-            color: #fff;
+        .hero-cap h2 {
+            font-size: 48px;
             font-weight: 800;
             letter-spacing: 2px;
-            margin-bottom: 10px;
-            animation: fadeInDown 0.8s ease-in-out;
+            text-transform: uppercase;
+        }
+
+        /* Responsive */
+        @media (max-width: 767px) {
+            .slider-height2 {
+                height: 350px;
+                /* Optional: Reduce height for mobile */
+                background-attachment: scroll;
+                /* FIX mobile parallax issue */
+            }
+
+            .hero-cap h2 {
+                font-size: 32px;
+            }
         }
 
         /* Home Button */
@@ -410,14 +428,22 @@
         }
 
         .about-caption .btn {
-            background: #fbb03b;
-            color: #000;
+            background: red;
+            color: white;
             font-weight: 700;
             padding: 12px 30px;
             border-radius: 5px;
             transition: 0.3s;
             height: 50px;
 
+            /* Center text properly */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            /* Optional for better look */
+            text-align: center;
+            font-size: 16px;
         }
 
         .about-caption .btn:hover {
@@ -515,45 +541,123 @@
             font-size: 16px;
         }
 
-        /* Skill Bars */
-        .about-bar .ab-item {
-            margin-top: 25px;
+        /* Skill Box Wrapper - Always Center */
+        .skill-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            /* Center items */
+            align-items: center;
+            gap: 30px;
+            /* Space between circles */
+            text-align: center;
         }
 
-        .about-bar p {
-            font-size: 16px;
-            margin-bottom: 8px;
+        /* Individual Skill Box */
+        .skill-box {
+            width: 180px;
+        }
+
+        /* Circle Style */
+        .circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: conic-gradient(red var(--percent), #222 var(--percent));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+            /* Center the circle */
+            position: relative;
+        }
+
+        /* Inner Circle */
+        .inner-circle {
+            width: 110px;
+            height: 110px;
+            background: #111;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        /* Skill Name */
+        .skill-name {
+            margin-top: 10px;
+            font-size: 18px;
             font-weight: 600;
         }
 
-        /* Bar Filler */
-        .barfiller {
-            width: 100%;
-            height: 10px;
-            background: #333;
-            border-radius: 5px;
-            position: relative;
-            overflow: hidden;
+        /* ------------------------------ */
+        /* RESPONSIVE FIXED CENTER */
+        /* ------------------------------ */
+
+        @media (max-width: 992px) {
+            .skill-box {
+                width: 160px;
+            }
+
+            .circle {
+                width: 130px;
+                height: 130px;
+            }
+
+            .inner-circle {
+                width: 100px;
+                height: 100px;
+                font-size: 20px;
+            }
         }
 
-        .barfiller .fill {
-            height: 100%;
-            background: #fbb03b;
-            width: 0;
-            border-radius: 5px;
-            transition: width 1.6s ease-in-out;
+        @media (max-width: 768px) {
+            .skill-wrapper {
+                justify-content: center;
+                /* Keep Center */
+                text-align: center;
+            }
+
+            .skill-box {
+                width: 150px;
+            }
+
+            .circle {
+                width: 120px;
+                height: 120px;
+            }
+
+            .inner-circle {
+                width: 90px;
+                height: 90px;
+                font-size: 18px;
+            }
+
+            .skill-name {
+                font-size: 16px;
+            }
         }
 
-        .barfiller .tip {
-            position: absolute;
-            right: 0;
-            top: -25px;
-            background: #fbb03b;
-            color: #000;
-            padding: 3px 6px;
-            border-radius: 5px;
-            font-weight: 700;
+        @media (max-width: 480px) {
+            .circle {
+                width: 110px;
+                height: 110px;
+            }
+
+            .inner-circle {
+                width: 85px;
+                height: 85px;
+            }
+
+            .skill-name {
+                font-size: 15px;
+            }
         }
+
+
 
         /* Responsive */
         @media (max-width: 992px) {
@@ -1096,34 +1200,29 @@
                                     modern equipment, expert guidance, and personalised fitness plans.
                                 </p>
                             </div>
+                            <div class="skill-wrapper">
 
-                            <div class="about-bar">
-                                <div class="ab-item">
-                                    <p>Body Building</p>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" data-percentage="80">
-                                            <span class="progress-text">0%</span>
-                                        </div>
+                                <div class="skill-box">
+                                    <div class="circle" style="--percent: 90%;">
+                                        <div class="inner-circle">90%</div>
                                     </div>
+                                    <p class="skill-name">Strength</p>
                                 </div>
 
-                                <div class="ab-item">
-                                    <p>Training</p>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" data-percentage="85">
-                                            <span class="progress-text">0%</span>
-                                        </div>
+                                <div class="skill-box">
+                                    <div class="circle" style="--percent: 80%;">
+                                        <div class="inner-circle">80%</div>
                                     </div>
+                                    <p class="skill-name">Cardio</p>
                                 </div>
 
-                                <div class="ab-item">
-                                    <p>Fitness</p>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" data-percentage="75">
-                                            <span class="progress-text">0%</span>
-                                        </div>
+                                <div class="skill-box">
+                                    <div class="circle" style="--percent: 75%;">
+                                        <div class="inner-circle">75%</div>
                                     </div>
+                                    <p class="skill-name">Flexibility</p>
                                 </div>
+
                             </div>
 
                         </div>
@@ -1158,7 +1257,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="single-team mb-30">
                             <div class="team-img">
-                                <img src="assets/img/gallery/team1.png" alt="">
+                                <img src="assets/img/tt1.jpg" alt="">
                                 <div class="team-caption">
                                     <span>Creative derector</span>
                                     <h3><a href="#">Jhon Sunsaev</a></h3>
@@ -1169,7 +1268,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="single-team mb-30">
                             <div class="team-img">
-                                <img src="assets/img/gallery/team2.png" alt="">
+                                <img src="assets/img/tt2.jpg" alt="">
                                 <div class="team-caption">
                                     <span>Creative derector</span>
                                     <h3><a href="#">Jhon Sunsaev</a></h3>
@@ -1180,7 +1279,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="single-team mb-30">
                             <div class="team-img">
-                                <img src="assets/img/gallery/team3.png" alt="">
+                                <img src="assets/img/tt3.jpg" alt="">
                                 <div class="team-caption">
                                     <span>Creative derector</span>
                                     <h3><a href="#">Jhon Sunsaev</a></h3>
@@ -1193,7 +1292,7 @@
         </div>
         <!-- Team Ara End -->
 
-        <section class="banner-section set-bg" data-setbg="assets/img/gallery/team1.png">
+        <section class="banner-section set-bg" data-setbg="assets/img/bb5.jpg">
             <div class="banner-overlay"></div>
             <div class="container">
                 <div class="row">
@@ -1214,7 +1313,7 @@
                 <div class="row">
                     <div class="col-md-4">
                         <div class="gt-text">
-                           <i class="fa-solid fa-location-dot"></i>
+                            <i class="fa-solid fa-location-dot"></i>
                             <p>333 Middle Winchendon Rd, Rindge,<br /> NH 03461</p>
                         </div>
                     </div>
@@ -1242,7 +1341,7 @@
 
     <footer>
         <!--? Footer Start-->
-        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+        <div class="footer-area section-bg" data-background="assets/img/bb1.jpg">
             <div class="container">
                 <div class="footer-top footer-padding">
                     <!-- Footer Menu -->
@@ -1252,6 +1351,7 @@
                                 <div class="footer-tittle">
                                     <h4>Useful links</h4>
                                     <ul>
+                                        <li><a href="index.html">Home</a></li>
                                         <li><a href="about.html">About</a></li>
                                         <li><a href="gallery.html">Gallery</a></li>
                                         <li><a href="services.html">Services</a></li>
@@ -1370,28 +1470,14 @@
 
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const fills = document.querySelectorAll(".progress-fill");
+        document.querySelectorAll(".circle").forEach(circle => {
+            let percent = circle.getAttribute("data-percent");
+            let angle = (percent / 100) * 360;
 
-            fills.forEach(fill => {
-                let percent = fill.getAttribute("data-percentage");
-                let counter = 0;
-
-                // Animate bar width
-                fill.style.width = percent + "%";
-
-                // Count-up text animation
-                let interval = setInterval(() => {
-                    if (counter >= percent) {
-                        clearInterval(interval);
-                    } else {
-                        counter++;
-                        fill.querySelector(".progress-text").innerText = counter + "%";
-                    }
-                }, 20);
-            });
+            circle.style.background = `conic-gradient(red ${angle}deg, #ddd ${angle}deg)`;
         });
     </script>
+
 
     <script>
         $('.set-bg').each(function () {

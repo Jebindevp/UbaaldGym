@@ -196,29 +196,27 @@
         }
 
 
-
-        /* Hero Background */
-        .hero-bg {
-            background: url("assets/img/bb1.jpg") no-repeat center center/cover;
+        /* ----------------------------------------------------
+   HERO PARALLAX SECTION
+---------------------------------------------------- */
+        .slider-height2 {
+            height: 500px;
+            min-height: 500px;
+            background: url("assets/img/bb9.jpg") center/cover no-repeat;
             background-attachment: fixed;
-            /* <-- FIXED BACKGROUND */
             position: relative;
-            width: 100%;
-            height: 60vh;
             display: flex;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
+            overflow: hidden;
         }
 
         /* Dark Overlay */
-        .hero-bg::before {
+        .slider-height2::before {
             content: "";
             position: absolute;
-            width: 100%;
-            height: 100%;
+            inset: 0;
             background: rgba(0, 0, 0, 0.55);
-            top: 0;
-            left: 0;
             z-index: 1;
         }
 
@@ -229,37 +227,34 @@
             text-align: center;
         }
 
-        /* Hero Title */
+        /* Heading */
         .hero-cap2 h2 {
             font-size: 55px;
             font-weight: 800;
             color: #fff;
             text-transform: uppercase;
-            margin-bottom: 10px;
+            margin-bottom: 15px;
         }
 
         /* Home Button */
-        .hero-home-btn {
+        .home-btn {
             display: inline-block;
-            margin-top: 10px;
-            padding: 12px 30px;
-            background: #fbb03b;
-            color: #000;
-            font-weight: 700;
+            margin-top: 15px;
+            padding: 10px 34px;
+            font-size: 16px;
+            background: #ff4500;
+            color: #fff;
             border-radius: 30px;
-            text-transform: uppercase;
-            transition: 0.3s ease;
+            transition: .3s ease-in-out;
         }
 
-        .hero-home-btn:hover {
-            background: #ffffff;
-            color: #000;
+        .home-btn:hover {
+            background: #fff;
+            color: #ff4500;
+            transform: translateY(-4px);
         }
 
-        /* -----------------------
-   Responsive Design
--------------------------*/
-
+        /* Responsive Hero */
         @media(max-width: 992px) {
             .hero-cap2 h2 {
                 font-size: 42px;
@@ -267,22 +262,126 @@
         }
 
         @media(max-width: 768px) {
-            .hero-bg {
-                height: 45vh;
+            .slider-height2 {
                 background-attachment: scroll;
-                /* better for mobile performance */
+                /* Prevent lag on mobile */
+                height: 350px;
+                min-height: 350px;
             }
 
             .hero-cap2 h2 {
-                font-size: 32px;
+                font-size: 30px;
             }
 
-            .hero-home-btn {
-                padding: 10px 20px;
+            .home-btn {
                 font-size: 14px;
+                padding: 9px 26px;
             }
         }
-        
+
+        /* ----------------------------------------------------
+   GALLERY SECTION
+---------------------------------------------------- */
+        .gallery-section {
+            padding: 70px 0;
+            background: #f7f7f7;
+        }
+
+        .gallery-title {
+            text-align: center;
+            font-size: 34px;
+            font-weight: 800;
+            margin-bottom: 45px;
+            color: #000;
+        }
+
+        /* Responsive Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        /* Single Card */
+        .gallery-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #000;
+            cursor: pointer;
+            transition: transform .35s ease, box-shadow .35s ease;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.25);
+        }
+
+        /* Image */
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            max-height: 260px;
+            object-fit: cover;
+            transition: transform .45s ease;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.20);
+        }
+
+        /* Overlay */
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity .35s ease;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery-card:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Overlay Text */
+        .gallery-overlay h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .gallery-overlay p {
+            font-size: 14px;
+            opacity: .9;
+        }
+
+        /* Responsive Image Adjustments */
+        @media(max-width: 768px) {
+            .gallery-title {
+                font-size: 28px;
+            }
+
+            .gallery-card img {
+                max-height: 220px;
+            }
+        }
+
+        @media(max-width: 480px) {
+            .gallery-title {
+                font-size: 24px;
+            }
+
+            .gallery-card img {
+                max-height: 190px;
+            }
+        }
     </style>
 </head>
 
@@ -350,9 +449,7 @@
                                 <h2>Our Gallery</h2>
 
                                 <!-- Home Button -->
-                                <a href="index.html" class="hero-home-btn">
-                                    <i class="fa fa-home"></i> Home
-                                </a>
+                                <a href="index.html" class="home-btn">Home</a>
 
                             </div>
                         </div>
@@ -363,87 +460,92 @@
         <!-- Hero End -->
 
         <!--? Gallery Area Start -->
-        <div class="gallery-area section-padding30">
-            <div class="container-fluid p-0 fix">
-                <div class="row">
-                    <div class="col-lg-6">
-                        <div class="box snake mb-30">
-                            <div class="gallery-img big-img"
-                                style="background-image: url(assets/img/gallery/gallery1.png);"></div>
-                            <div class="overlay">
-                                <div class="overlay-content">
-                                    <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
-                                    <h3>Best fitness gallery</h3>
-                                    <p>Fitness, Body</p>
-                                </div>
-                            </div>
+        <section class="gallery-section">
+            <div class="container">
+                <h2 class="gallery-title" style="color: #000;">Fitness Gallery</h2>
+
+                <div class="gallery-grid">
+
+                    <!-- Repeat this card for 20 items -->
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery1.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Best Fitness Gallery</h3>
+                            <p>Fitness, Body</p>
                         </div>
                     </div>
-                    <div class="col-lg-6">
-                        <div class="row">
-                            <div class="col-lg-6 col-md-6 col-sm-6">
-                                <div class="box snake mb-30">
-                                    <div class="gallery-img small-img"
-                                        style="background-image: url(assets/img/gallery/gallery2.png);"></div>
-                                    <div class="overlay">
-                                        <div class="overlay-content">
-                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
-                                            <h3>Best fitness gallery</h3>
-                                            <p>Fitness, Body</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-md-6 col-sm-6">
-                                <div class="box snake mb-30">
-                                    <div class="gallery-img small-img"
-                                        style="background-image: url(assets/img/gallery/gallery3.png);"></div>
-                                    <div class="overlay">
-                                        <div class="overlay-content">
-                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
-                                            <h3>Best fitness gallery</h3>
-                                            <p>Fitness, Body</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-md-6 col-sm-6">
-                                <div class="box snake mb-30">
-                                    <div class="gallery-img small-img"
-                                        style="background-image: url(assets/img/gallery/gallery4.png);"></div>
-                                    <div class="overlay">
-                                        <div class="overlay-content">
-                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
-                                            <h3>Best fitness gallery</h3>
-                                            <p>Fitness, Body</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-md-6 col-sm-6">
-                                <div class="box snake mb-30">
-                                    <div class="gallery-img small-img"
-                                        style="background-image: url(assets/img/gallery/gallery5.png);"></div>
-                                    <div class="overlay">
-                                        <div class="overlay-content">
-                                            <a href="gallery.html"><i class="ti-arrow-top-right"></i></a>
-                                            <h3>Best fitness gallery</h3>
-                                            <p>Fitness, Body</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery2.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Body Building</h3>
+                            <p>Strength, Power</p>
                         </div>
                     </div>
+
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery3.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Gym Motivation</h3>
+                            <p>Workout, Fitness</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery4.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Crossfit Challenge</h3>
+                            <p>Crossfit, Endurance</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery5.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Yoga Training</h3>
+                            <p>Yoga, Balance</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery5.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Yoga Training</h3>
+                            <p>Yoga, Balance</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery5.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Yoga Training</h3>
+                            <p>Yoga, Balance</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-card">
+                        <img src="assets/img/gallery/gallery5.png" alt="Gallery">
+                        <div class="gallery-overlay">
+                            <h3>Yoga Training</h3>
+                            <p>Yoga, Balance</p>
+                        </div>
+                    </div>
+
+
+
+
+
+                    <!-- Copy above card 15 more times to complete 20 -->
                 </div>
             </div>
-        </div>
+        </section>
+
         <!-- Gallery Area End -->
     </main>
 
     <footer>
         <!--? Footer Start-->
-        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+        <div class="footer-area section-bg" data-background="assets/img/bb1.jpg">
             <div class="container">
                 <div class="footer-top footer-padding">
                     <!-- Footer Menu -->
@@ -453,6 +555,7 @@
                                 <div class="footer-tittle">
                                     <h4>Useful links</h4>
                                     <ul>
+                                        <li><a href="index.html">Home</a></li>
                                         <li><a href="about.html">About</a></li>
                                         <li><a href="gallery.html">Gallery</a></li>
                                         <li><a href="services.html">Services</a></li>

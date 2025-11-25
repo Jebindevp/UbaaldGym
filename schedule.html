@@ -197,22 +197,23 @@
 
 
 
-        /* Background Section */
+        /* Banner Wrapper */
         .slider-area2 {
             width: 100%;
-            height: 50vh;
             position: relative;
         }
 
+        /* Background Image Section (500px height) */
         .slider-height2 {
-            height: 50vh;
-            background-image: url("assets/img/bb2.jpg");
-            /* Change Your Image */
+            height: 500px;
+            /* ★ FIXED HEIGHT */
+            background-image: url("assets/img/bb7.jpg");
+            /* ★ Change image if needed */
             background-size: cover;
             background-position: center;
-            background-attachment: fixed;
-            /* Fixed BG */
             background-repeat: no-repeat;
+            background-attachment: fixed;
+            /* ★ Fixed Parallax BG */
             position: relative;
             overflow: hidden;
         }
@@ -228,67 +229,94 @@
             z-index: 1;
         }
 
-        /* Heading */
-        .hero-cap2 h2 {
-            font-size: 56px;
-            font-weight: 800;
-            color: #fff;
+        /* Heading Section */
+        .hero-cap2 {
             position: relative;
             z-index: 2;
-            animation: fadeInUp 1s ease;
+        }
+
+        .hero-cap2 h2 {
+            font-size: 55px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #fff;
+            margin-bottom: 15px;
+            animation: fadeInDown 0.8s ease-in-out;
         }
 
         /* Home Button */
         .home-btn {
             display: inline-block;
-            margin-top: 15px;
-            padding: 10px 28px;
-            background: #fbb03b;
-            color: #000;
-            font-weight: 700;
-            font-size: 18px;
+            margin-top: 10px;
+            padding: 10px 30px;
+            background: #ff3b3b;
+            color: #fff;
+            font-size: 16px;
             border-radius: 30px;
-            text-decoration: none;
-            position: relative;
+            transition: 0.3s ease-in-out;
             z-index: 2;
-            transition: 0.3s ease;
+            position: relative;
         }
 
         .home-btn:hover {
             background: #fff;
-            color: #000;
+            color: #ff3b3b;
+            transform: translateY(-3px);
         }
 
-        /* Animation */
-        @keyframes fadeInUp {
-            from {
-                transform: translateY(20px);
-                opacity: 0;
-            }
-
-            to {
-                transform: translateY(0);
-                opacity: 1;
-            }
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
+        /* Responsive Design */
+        @media (max-width: 992px) {
             .slider-height2 {
-                height: 35vh;
+                height: 400px;
+                /* Tab View */
                 background-attachment: scroll;
-                /* Better for mobile */
+                /* Fixes lag on mobile */
             }
 
             .hero-cap2 h2 {
-                font-size: 36px;
+                font-size: 42px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .slider-height2 {
+                height: 350px;
+            }
+
+            .hero-cap2 h2 {
+                font-size: 32px;
             }
 
             .home-btn {
-                font-size: 16px;
                 padding: 8px 22px;
+                font-size: 14px;
             }
         }
+
+        @media (max-width: 480px) {
+            .slider-height2 {
+                height: 300px;
+                /* Mobile */
+            }
+
+            .hero-cap2 h2 {
+                font-size: 26px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
 
 
 
@@ -804,6 +832,7 @@
 
             </div>
         </div>
+
         <!-- Hero End -->
 
         <!-- Class Timetable Section Begin -->
@@ -820,10 +849,10 @@
                     <div class="col-lg-6">
                         <div class="table-controls">
                             <ul>
-                                <li class="active" data-tsfilter="all">All</li>
-                                <li data-tsfilter="fitness">Fitness Tips</li>
+                                <li class="active" data-tsfilter="all">All event</li>
+                                <!-- <li data-tsfilter="fitness">Fitness Tips</li>
                                 <li data-tsfilter="motivation">Motivation</li>
-                                <li data-tsfilter="workout">Workout</li>
+                                <li data-tsfilter="workout">Workout</li> -->
                             </ul>
                         </div>
                     </div>
@@ -844,110 +873,140 @@
                                 <th>Sunday</th>
                             </tr>
                         </thead>
-
                         <tbody>
                             <tr>
-                                <td class="class-time">6.00am - 8.00am</td>
-
+                                <td class="class-time">5.00am - 7.00am</td>
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                    <h5>Weight Loss</h5>
-                                    <span>Trainer: Daniel</span>
+                                    <h5>PUSH</h5>
+                                    <span>CHEST</span>
                                 </td>
-
-                                <td class="hover-bg ts-meta" data-tsmeta="fitness">
-                                    <h5>Cardio</h5>
-                                    <span>Trainer: Steve</span>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                    <h5>PULL</h5>
+                                    <span>BICEPS</span>
                                 </td>
-
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                    <h5>Yoga</h5>
-                                    <span>Trainer: Keaf</span>
+                                    <h5>PUSH</h5>
+                                    <span>SHOLDER</span>
                                 </td>
-
-                                <td class="hover-bg ts-meta" data-tsmeta="fitness">
-                                    <h5>Fitness</h5>
-                                    <span>Trainer: Kimberly</span>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                    <h5>PUSH</h5>
+                                    <span>CHEST</span>
                                 </td>
-
-                                <td class="dark-bg blank-td"></td>
-
-                                <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                    <h5>Boxing</h5>
-                                    <span>Trainer: Adam</span>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                    <h5>PULL</h5>
+                                    <span>BICEPS</span>
                                 </td>
-
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                    <h5>PUSH</h5>
+                                    <span>SHOLDER</span>
+                                </td>
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                    <h5>Leave</h5>
-                                    <span>Rest the Body</span>
+                                    <h5>Holiday</h5>
+                                    <span>Rest Body</span>
                                 </td>
                             </tr>
-
                             <tr>
-                                <td class="class-time">10.00am - 12.00pm</td>
-
-                                <td class="blank-td"></td>
-
+                                <td class="class-time">7.00am - 9.00am</td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>PUSH</h5>
+                                    <span>BACK</span>
+                                </td>
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
-                                    <h5>Fitness</h5>
-                                    <span>Kimberly Stone</span>
+                                    <h5>PULL</h5>
+                                    <span>TRICEPS</span>
                                 </td>
-
-                                <td class="hover-bg ts-meta" data-tsmeta="workout">
-                                    <h5>Weight Loss</h5>
-                                    <span>Daniel</span>
+                                <td class="dark-bg dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>PULL</h5>
+                                    <span>ABS</span>
                                 </td>
-
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                    <h5>PUSH</h5>
+                                    <span>BACK</span>
+                                </td>
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
-                                    <h5>Cardio</h5>
-                                    <span>Steve</span>
+                                    <h5>PULL</h5>
+                                    <span>TRICEPS</span>
                                 </td>
-
-                                <td class="hover-bg ts-meta" data-tsmeta="workout">
-                                    <h5>Body Building</h5>
-                                    <span>Robert</span>
-                                </td>
-
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
-                                    <h5>Karate</h5>
-                                    <span>Donald</span>
+                                    <h5>PULL</h5>
+                                    <span>ABS</span>
                                 </td>
-
-                                <td class="blank-td"></td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>Holiday</h5>
+                                    <span>Rest Body</span>
+                                </td>
                             </tr>
-
                             <tr>
-                                <td class="class-time">5.00pm - 7.00pm</td>
-
-                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
-                                    <h5>Boxing</h5>
-                                    <span>Adam</span>
+                                <td class="class-time">10.00am - 03.00pm</td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness" colspan="6">
+                                    <h5>Ladies Workout Time</h5>
+                                    <span>Exclusive Slot for Women</span><br>
                                 </td>
-
-                                <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                    <h5>Karate</h5>
-                                    <span>Donald</span>
-                                </td>
-
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                    <h5>Body Building</h5>
-                                    <span>Robert</span>
+                                    <h5>Holiday</h5>
+                                    <span>Rest Body</span>
                                 </td>
-
-                                <td class="blank-td"></td>
-
-                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
-                                    <h5>Yoga</h5>
-                                    <span>Keaf</span>
-                                </td>
-
-                                <td class="hover-bg ts-meta" data-tsmeta="motivation">
-                                    <h5>Cardio</h5>
-                                    <span>Steve</span>
-                                </td>
-
+                            </tr>
+                            <tr>
+                                <td class="class-time">4.00pm - 6.00pm</td>
                                 <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
-                                    <h5>Fitness</h5>
-                                    <span>Kimberly</span>
+                                    <h5>PUSH</h5>
+                                    <span>CHEST</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                    <h5>PULL</h5>
+                                    <span>BICEPS</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>PULL</h5>
+                                    <span>LEGS</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>PULL</h5>
+                                    <span>TRICEPS</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>PULL</h5>
+                                    <span>TRICEPS</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                    <h5>PULL</h5>
+                                    <span>FOREARM</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>Holiday</h5>
+                                    <span>Rest Body</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="class-time">7.00pm - 9.00pm</td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                    <h5>PUSH</h5>
+                                    <span>SHOLDER</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                    <h5>PULL</h5>
+                                    <span>FOREARM</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                    <h5>PULL</h5>
+                                    <span>ABS</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>PUSH</h5>
+                                    <span>BACK</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="motivation">
+                                    <h5>PUSH</h5>
+                                    <span>CHEST</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="fitness">
+                                    <h5>PULL</h5>
+                                    <span>LEGS</span>
+                                </td>
+                                <td class="dark-bg hover-bg ts-meta" data-tsmeta="workout">
+                                    <h5>Holiday</h5>
+                                    <span>Rest Body</span>
                                 </td>
                             </tr>
                         </tbody>
@@ -997,7 +1056,7 @@
                     </div>
 
                     <!-- CALCULATOR -->
-                    <div class="col-lg-6">
+                    <div class="col-lg-6" style="margin-top: 50px;">
                         <div class="section-title chart-calculate-title">
                             <span>check your body</span>
                             <h2>CALCULATE YOUR BMI</h2>
@@ -1018,15 +1077,16 @@
                                     <div class="col-sm-6">
                                         <input id="age" type="number" placeholder="Age" required>
                                     </div>
-                                    <div class="col-sm-6" style="color: black;">
+                                    <div class="col-sm-6" style="color: red;">
                                         <select id="sex" required>
-                                            <option value="">Sex</option>
+                                            <option value="">Gender</option>
                                             <option value="Male">Male</option>
                                             <option value="Female">Female</option>
+                                            <option value="Female">Other</option>
                                         </select>
                                     </div>
 
-                                    <div class="col-lg-12">
+                                    <div class="col-lg-12" style="margin-top: 20px;">
                                         <button type="submit">Calculate</button>
                                     </div>
                                 </div>
@@ -1127,7 +1187,7 @@
 
     <footer>
         <!--? Footer Start-->
-        <div class="footer-area section-bg" data-background="assets/img/gallery/section_bg03.png">
+        <div class="footer-area section-bg" data-background="assets/img/bb1.jpg">
             <div class="container">
                 <div class="footer-top footer-padding">
                     <!-- Footer Menu -->
@@ -1137,6 +1197,7 @@
                                 <div class="footer-tittle">
                                     <h4>Useful links</h4>
                                     <ul>
+                                        <li><a href="index.html">Home</a></li>
                                         <li><a href="about.html">About</a></li>
                                         <li><a href="gallery.html">Gallery</a></li>
                                         <li><a href="services.html">Services</a></li>
