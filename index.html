@@ -212,6 +212,7 @@
             overflow: hidden;
         }
 
+        /* SLIDER CONTAINER */
         .slider-container {
             display: flex;
             width: 200%;
@@ -229,6 +230,9 @@
             padding-right: 8%;
             background-size: cover;
             background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            /* FIXED IMAGE */
         }
 
         /* Background Images */
@@ -237,8 +241,55 @@
         }
 
         .slide:nth-child(2) {
-            background-image: url("gym2.jpg");
+            background-image: url("assets/img/cc3.jpg");
         }
+
+        /* Fade Overlay for readability */
+        .slide::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            z-index: 1;
+        }
+
+        .slide>* {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            .slide {
+                background-attachment: scroll;
+                /* Performance fix on mobile */
+                background-position: center;
+            }
+
+            .slider-area {
+                height: 60vh;
+                /* Mobile Height */
+            }
+
+            .slide {
+                height: 60vh;
+                padding-left: 5%;
+                padding-right: 5%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .slider-area {
+                height: 55vh;
+            }
+
+            .slide {
+                height: 55vh;
+            }
+        }
+
+
 
         /* TEXT BLOCK */
         .slide-content {
@@ -1565,7 +1616,7 @@
                             <table>
                                 <thead>
                                     <tr>
-                                        <th></th>
+                                        <th>Time & Day</th>
                                         <th>Monday</th>
                                         <th>Tuesday</th>
                                         <th>Wednesday</th>
